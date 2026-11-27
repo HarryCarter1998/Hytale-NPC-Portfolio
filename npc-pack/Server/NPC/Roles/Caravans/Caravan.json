@@ -1,0 +1,122 @@
+{
+  "Type": "Generic",
+  "Parameters": {
+    "Appearance": {
+      "Value": "CaravanL0",
+      "Description": "Model to be used"
+    },
+    "MaxSpeed": {
+      "Value": 1.0,
+      "Description": "Max NPC walk speed"
+    },
+    "RunThreshold": {
+      "Value": 0.8,
+      "Description": "Speed threshold to use run locomotion"
+    },
+    "Invulnerable": {
+      "Value": true,
+      "Description": "Whether this NPC is invulnerable."
+    },
+    "MemoriesNameOverride": {
+      "Value": "Caravan",
+      "Description": "Overrides the memory name if set"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Caravan.name",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "StartState": "Idle",
+  "DisplayNames": [
+    "Caravan"
+  ],
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": "Neutral",
+  "Appearance": {
+    "Compute": "Appearance"
+  },
+  "MaxHealth": 100,
+  "IsMemory": false,
+  "MemoriesCategory": "Critter",
+  "MemoriesNameOverride": {
+    "Compute": "MemoriesNameOverride"
+  },
+  "DisableDamageGroups": [
+    "Self"
+  ],
+  "Invulnerable": {
+    "Compute": "Invulnerable"
+  },
+  "KnockbackScale": 0.5,
+  "MotionControllerList": [
+    {
+      "Type": "CRUnitWalk",
+      "$Comment": "Contested Realms: like clan units, a caravan never purposefully walks off a 2-block fall; with the engine's default it dropped into dips its one-block climb could not leave.",
+      "MaxDropHeight": 1.5,
+      "MaxDropHeightRelaxedAdjustment": 0,
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "Gravity": 10,
+      "RunThreshold": {
+        "Compute": "RunThreshold"
+      },
+      "MaxFallSpeed": 15,
+      "MaxRotationSpeed": 360,
+      "Acceleration": 10,
+      "MinJumpHeight": 0.8
+    }
+  ],
+  "Instructions": [
+    {
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "CROrderTarget"
+          },
+          "BodyMotion": {
+            "Type": "CROrderSeek",
+            "UsePathfinder": true,
+            "SlowDownDistance": 4,
+            "StopDistance": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Idle"
+          },
+          "Instructions": [
+            {
+              "Continue": true,
+              "Sensor": {
+                "Type": "CROrderTarget"
+              },
+              "BodyMotion": {
+                "Type": "CROrderSeek",
+                "UsePathfinder": true,
+                "SlowDownDistance": 4,
+                "StopDistance": 2.5
+              }
+            },
+            {
+              "Sensor": {
+                "Type": "Any"
+              },
+              "BodyMotion": {
+                "Type": "Nothing"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  }
+}

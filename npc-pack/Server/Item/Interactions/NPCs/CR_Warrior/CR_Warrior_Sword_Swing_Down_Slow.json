@@ -1,0 +1,9 @@
+{
+  "Parent": "NPC_Attack_Melee_Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "CR_Warrior_Sword",
+    "ItemAnimationId": "SwingDown_Slow"
+  },
+  "RunTime": 1.32,
+  "Next": "CR_Warrior_Attack_Selector_Slow"
+}

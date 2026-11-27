@@ -1,0 +1,28 @@
+{
+  "Interactions": [
+    {
+      "Type": "Chaining",
+      "ChainId": "WarriorSlashes",
+      "ChainingAllowance": 15,
+      "Next": [
+        "CR_Warrior_Sword_Swing_Down",
+        "CR_Warrior_Sword_Swing_Right_Slow",
+        "CR_Warrior_Sword_Stab_Fast",
+        "CR_Warrior_Sword_Swing_Left",
+        "CR_Warrior_Sword_Swing_Down_Fast",
+        "CR_Warrior_Sword_Swing_Right",
+        "CR_Warrior_Sword_Stab_Slow",
+        "CR_Warrior_Sword_Swing_Left_Fast",
+        "CR_Warrior_Sword_Swing_Down_Slow",
+        "CR_Warrior_Sword_Swing_Right_Fast",
+        "CR_Warrior_Sword_Stab",
+        "CR_Warrior_Sword_Swing_Left_Slow"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

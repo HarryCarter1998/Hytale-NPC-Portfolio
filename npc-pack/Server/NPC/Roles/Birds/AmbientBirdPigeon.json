@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Pigeon",
+    "FlockArray": [
+      "AmbientBirdPigeon"
+    ],
+    "DropList": "",
+    "MaxHealth": 20,
+    "WanderRadius": 15,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Pigeon.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

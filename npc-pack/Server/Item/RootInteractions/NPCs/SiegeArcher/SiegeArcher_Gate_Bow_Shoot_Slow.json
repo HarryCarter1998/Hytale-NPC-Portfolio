@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    "SiegeArcher_Gate_Bow_Shoot_Slow"
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

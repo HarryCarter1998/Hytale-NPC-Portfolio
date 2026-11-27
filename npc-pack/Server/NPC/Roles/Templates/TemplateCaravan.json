@@ -1,0 +1,108 @@
+{
+  "Type": "Abstract",
+  "KnockbackScale": 0.5,
+  "Parameters": {
+    "Appearance": {
+      "Value": "Mouse",
+      "Description": "Model to be used"
+    },
+    "MaxSpeed": {
+      "Value": 1.0,
+      "Description": "Max NPC walk speed"
+    },
+    "RunThreshold": {
+      "Value": 0.3,
+      "Description": "Speed threshold to use run locomotion"
+    },
+    "AttitudeGroup": {
+      "Value": "Critters",
+      "Description": "This NPCs attitude group"
+    },
+    "DefaultPlayerAttitude": {
+      "Value": "Ignore",
+      "Description": "Default attitude towards players"
+    },
+    "MaxHealth": {
+      "Value": 100,
+      "Description": "Max health for the NPC"
+    },
+    "IsMemory": {
+      "Value": false,
+      "Description": "Defines if the NPC is a memory"
+    },
+    "MemoriesCategory": {
+      "Value": "Other",
+      "Description": "Defines the category of the memory"
+    },
+    "MemoriesNameOverride": {
+      "Value": "",
+      "Description": "Overrides the memory name if set"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Template.name",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "IsMemory": {
+    "Compute": "IsMemory"
+  },
+  "MemoriesCategory": {
+    "Compute": "MemoriesCategory"
+  },
+  "MemoriesNameOverride": {
+    "Compute": "MemoriesNameOverride"
+  },
+  "Appearance": {
+    "Compute": "Appearance"
+  },
+  "DisableDamageGroups": [
+    "Self",
+    "Player"
+  ],
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": {
+    "Compute": "DefaultPlayerAttitude"
+  },
+  "AttitudeGroup": {
+    "Compute": "AttitudeGroup"
+  },
+  "MotionControllerList": [
+    {
+      "Type": "CRUnitWalk",
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "Gravity": 10,
+      "RunThreshold": {
+        "Compute": "RunThreshold"
+      },
+      "MaxFallSpeed": 15,
+      "MaxRotationSpeed": 360,
+      "Acceleration": 10,
+      "MinJumpHeight": 0.8
+    }
+  ],
+  "MaxHealth": {
+    "Compute": "MaxHealth"
+  },
+  "Instructions": [
+    {
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "CROrderTarget"
+          },
+          "BodyMotion": {
+            "Type": "CROrderSeek",
+            "UsePathfinder": true,
+            "SlowDownDistance": 4,
+            "StopDistance": 2.5
+          }
+        }
+      ]
+    }
+  ],
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  }
+}

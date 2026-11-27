@@ -1,0 +1,25 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Owl_Brown",
+    "FlockArray": [
+      "AmbientBirdOwl_Brown"
+    ],
+    "DropList": "",
+    "MaxHealth": 29,
+    "WanderRadius": 12,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "MemoriesNameOverride": "Owl_Brown",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Owl_Brown.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

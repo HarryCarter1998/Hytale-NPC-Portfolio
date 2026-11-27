@@ -1,0 +1,96 @@
+{
+  "Type": "Generic",
+  "Appearance": "FoxMount",
+  "StartState": "Idle",
+  "NameTranslationKey": "server.npcRoles.FoxMount.name",
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": "Ignore",
+  "Invulnerable": true,
+  "MaxHealth": 100,
+  "KnockbackScale": 0.0,
+  "AttitudeGroup": "ClanMount",
+  "ApplySeparation": true,
+  "SeparationDistance": 1.2,
+  "SeparationWeight": 0.2,
+  "SeparationDistanceTarget": 0.6,
+  "SeparationNearRadiusTarget": 2,
+  "SeparationFarRadiusTarget": 7,
+  "FlockSpawnTypes": [
+    "FoxMount",
+    "WolfMount",
+    "DeerStagMount",
+    "HorseMount"
+  ],
+  "FlockAllowedNPC": [
+    "FoxMount",
+    "WolfMount",
+    "DeerStagMount",
+    "HorseMount"
+  ],
+  "ApplyAvoidance": false,
+  "DisableDamageGroups": [
+    "Self",
+    "Player",
+    "Predators",
+    "PredatorsBig"
+  ],
+  "MotionControllerList": [
+    {
+      "Type": "CRUnitWalk",
+      "$Comment": "Contested Realms: mounted units must never purposefully pathfind off a 2-block fall. 1-block steps still pass; knockback/physics can still push them off.",
+      "MaxDropHeight": 1.5,
+      "MaxDropHeightRelaxedAdjustment": 0,
+      "MaxWalkSpeed": 1.4,
+      "Gravity": 10,
+      "RunThreshold": 0.5,
+      "MaxFallSpeed": 15,
+      "MaxRotationSpeed": 360,
+      "Acceleration": 10,
+      "MinJumpHeight": 0.8
+    }
+  ],
+  "Instructions": [
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Idle"
+      },
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "CROrderTarget"
+          },
+          "BodyMotion": {
+            "Type": "CROrderSeek",
+            "UsePathfinder": true,
+            "SlowDownDistance": 4,
+            "StopDistance": 1.0
+          }
+        },
+        {
+          "Sensor": {
+            "Type": "Any"
+          },
+          "BodyMotion": {
+            "Type": "Nothing"
+          }
+        }
+      ]
+    }
+  ],
+  "InteractionInstruction": {
+    "Instructions": [
+      {
+        "Sensor": {
+          "Type": "Any"
+        },
+        "Actions": [
+          {
+            "Type": "SetInteractable",
+            "Interactable": false
+          }
+        ]
+      }
+    ]
+  }
+}

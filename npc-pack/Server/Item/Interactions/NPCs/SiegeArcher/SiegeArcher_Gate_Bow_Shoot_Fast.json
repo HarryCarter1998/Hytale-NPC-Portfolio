@@ -1,0 +1,17 @@
+{
+  "Type": "Simple",
+  "RunTime": 3.24,
+  "Effects": {
+    "ItemPlayerAnimationsId": "CR_Siege_Bow",
+    "ItemAnimationId": "Shoot_Fast"
+  },
+  "Next": {
+    "Type": "CRLaunchPiercingProjectile",
+    "RunTime": 0.81,
+    "ProjectileId": "SiegeArcher_Gate_Arrow",
+    "ProjectileKind": "Gate",
+    "Tags": {
+      "AimingReference": []
+    }
+  }
+}

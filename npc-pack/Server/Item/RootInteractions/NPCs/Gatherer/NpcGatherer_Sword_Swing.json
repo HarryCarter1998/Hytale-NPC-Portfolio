@@ -1,0 +1,18 @@
+{
+  "Interactions": [
+    {
+      "Type": "CRNpcCharging",
+      "$Comment": "Player sword Primary: tap = left/right/down combo, held ~0.65s+ = charged thrust (NPC hold is simulated)",
+      "DisplayProgress": false,
+      "Next": {
+        "0": "NpcGatherer_Sword_Combo",
+        "0.2": "NpcGatherer_Sword_ThrustGate"
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

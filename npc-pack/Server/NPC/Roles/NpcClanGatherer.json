@@ -1,0 +1,174 @@
+{
+  "Type": "Generic",
+  "KnockbackScale": 0.5,
+  "Parameters": {
+    "Appearance": {
+      "Value": "NpcClanGatherer",
+      "Description": "Player-looking gatherer with Chop/Mine/Till animation sets"
+    },
+    "MaxSpeed": {
+      "Value": 7.0,
+      "Description": "Top speed: player sprint (BaseSpeed 5.5 x ForwardSprintSpeedMultiplier 1.273), used when chasing animals"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.NpcClanGatherer.name",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "Invulnerable": true,
+  "MaxHealth": 1,
+  "Appearance": {
+    "Compute": "Appearance"
+  },
+  "HotbarSize": 4,
+  "HotbarItems": [
+    "ToolHatchet0",
+    "ToolPickaxe0",
+    "ToolHoe0",
+    "ToolSword0"
+  ],
+  "DisableDamageGroups": [
+    "Self"
+  ],
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": "Ignore",
+  "IsMemory": false,
+  "BreathesInWater": true,
+  "InitialMotionController": "Walk",
+  "MotionControllerList": [
+    {
+      "Type": "CRGathererWalk",
+      "$Comment": "MaxClimbHeight 4.3 matches the player mantle (4-block ledges) so workers reach outcrop ore; the shortest walls and fences are 5 tall, so settlements stay closed. Keep util.pathfinding.LedgeReach.STEP_UP in sync. WaterPathCostMultiplier: route cost of a deep-water step vs walking (swim ~5 vs walk ~3.6 b/s); NpcClanSwimSystem hands over to the Dive controller below in deep water.",
+      "WaterPathCostMultiplier": 1.5,
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "Gravity": 10,
+      "MaxFallSpeed": 8,
+      "Acceleration": 10,
+      "MaxRotationSpeed": 180,
+      "MaxClimbHeight": 4.3,
+      "MinJumpHeight": 0.6,
+      "JumpHeight": 0.5,
+      "JumpForce": 1.5
+    },
+    {
+      "Type": "CRGathererSwim",
+      "$Comment": "Surface buoyancy and bank approach use collision-tested Dive motion; NpcClanSwimSystem selects an exit before handing over to Walk.",
+      "MaxSwimSpeed": 5,
+      "MaxDiveSpeed": 3,
+      "MaxSinkSpeed": 4,
+      "MaxFallSpeed": 8,
+      "Gravity": 10,
+      "Acceleration": 10,
+      "MaxRotationSpeed": 180,
+      "MaxSwimTurnAngle": 180,
+      "SwimDepth": -0.2,
+      "MinDiveDepth": 0,
+      "MaxDiveDepth": 1.3,
+      "MinDepthAboveGround": 0,
+      "MinDepthBelowSurface": 0,
+      "DesiredDepthWeight": 1
+    }
+  ],
+  "Instructions": [
+    {
+      "Continue": true,
+      "Instructions": [
+        {
+          "Continue": true,
+          "Sensor": {
+            "Type": "Any",
+            "Once": true
+          },
+          "Actions": [
+            {
+              "Type": "Inventory",
+              "Operation": "EquipHotbar",
+              "Slot": 0,
+              "UseTarget": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Continue": true,
+      "Instructions": [
+        {
+          "$Comment": "Sprint after assigned livestock like a player chasing it (full MaxSpeed, above RunThreshold)",
+          "Sensor": {
+            "Type": "CRGathererTarget",
+            "Hunting": true
+          },
+          "BodyMotion": {
+            "Type": "CRGathererSeek",
+            "DesiredAltitudeWeight": 1,
+            "RelaxedConstraints": [],
+            "SlowDownDistance": 2.5,
+            "StopDistance": 1.8,
+            "RelativeSpeed": 1.0
+          },
+          "HeadMotion": {
+            "$Comment": "Look at the animal like a player aiming: the sword's hit arc follows head yaw/pitch",
+            "Type": "Watch"
+          }
+        },
+        {
+          "$Comment": "Jog to the assigned harvest block at player-like stand-off (~5.5 blocks/s, player run)",
+          "Sensor": {
+            "Type": "CRGathererTarget",
+            "Hunting": false
+          },
+          "BodyMotion": {
+            "Type": "CRGathererSeek",
+            "DesiredAltitudeWeight": 1,
+            "RelaxedConstraints": [],
+            "SlowDownDistance": 6,
+            "StopDistance": 0.35,
+            "RelativeSpeed": 0.79
+          }
+        },
+        {
+          "$Comment": "Ambient wander when idle so the settlement feels populated",
+          "Continue": true,
+          "Sensor": {
+            "Type": "Any"
+          },
+          "BodyMotion": {
+            "Type": "Sequence",
+            "Looped": true,
+            "Motions": [
+              {
+                "Type": "Timer",
+                "Time": [
+                  4,
+                  9
+                ],
+                "Motion": {
+                  "Type": "WanderInCircle",
+                  "Radius": 36,
+                  "RelativeSpeed": 0.24,
+                  "DesiredAltitudeWeight": 1
+                }
+              },
+              {
+                "Type": "Timer",
+                "Time": [
+                  1.5,
+                  3.5
+                ],
+                "Motion": {
+                  "Type": "Nothing"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  }
+}

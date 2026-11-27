@@ -1,0 +1,16 @@
+{
+  "Type": "StatsCondition",
+  "$Comment": "Player stamina gate (Weapon_Sword_Primary_Thrust_StaminaCondition): too tired to thrust -> normal combo",
+  "Costs": {
+    "Stamina": 0.1
+  },
+  "Failed": "NpcGatherer_Sword_Combo",
+  "Next": {
+    "Type": "ChangeStat",
+    "Behaviour": "Set",
+    "StatModifiers": {
+      "StaminaRegenDelay": -2
+    },
+    "Next": "NpcGatherer_Sword_ThrustCharge"
+  }
+}

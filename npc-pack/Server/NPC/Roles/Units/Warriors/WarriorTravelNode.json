@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Warrior",
+  "Modify": {
+    "Appearance": "WarriorT0TravelNode",
+    "MaxSpeed": 5.0,
+    "RunThreshold": 0.0
+  }
+}

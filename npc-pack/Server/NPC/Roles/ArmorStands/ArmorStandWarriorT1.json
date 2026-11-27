@@ -1,0 +1,43 @@
+{
+  "Type": "Generic",
+  "Appearance": "ArmorStandWarriorT1",
+  "StartState": "Idle",
+  "NameTranslationKey": "server.npcRoles.ArmorStandWarriorT1.name",
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": "Ignore",
+  "Invulnerable": true,
+  "MaxHealth": 1,
+  "KnockbackScale": 0.0,
+  "ApplySeparation": false,
+  "ApplyAvoidance": false,
+  "DisableDamageGroups": [
+    "Self",
+    "Player",
+    "Predators",
+    "PredatorsBig"
+  ],
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": 0.1,
+      "MinWalkSpeed": 0.1,
+      "Gravity": 10,
+      "RunThreshold": 1,
+      "MaxFallSpeed": 8,
+      "MaxRotationSpeed": 1,
+      "Acceleration": 10,
+      "MinJumpHeight": 0.1
+    }
+  ],
+  "Instructions": [
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Idle"
+      },
+      "BodyMotion": {
+        "Type": "Nothing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Warrior",
+  "Modify": {
+    "Appearance": "WarriorT0TravelField",
+    "MaxSpeed": 1.0,
+    "RunThreshold": 1.0
+  }
+}

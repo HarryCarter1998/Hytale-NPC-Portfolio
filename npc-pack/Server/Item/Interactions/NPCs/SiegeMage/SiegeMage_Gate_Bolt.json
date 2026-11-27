@@ -1,0 +1,14 @@
+{
+  "Type": "Simple",
+  "$Comment": "Waits for the CR_GateCast thrust (Cast_Summon frame 60) before the bolt leaves the staff.",
+  "RunTime": 1.667,
+  "Next": {
+    "Type": "CRLaunchPiercingProjectile",
+    "RunTime": 0.15,
+    "ProjectileId": "SiegeMage_Gate_Bolt",
+    "ProjectileKind": "Gate",
+    "Tags": {
+      "AimingReference": []
+    }
+  }
+}

@@ -1,0 +1,808 @@
+{
+  "Type": "Abstract",
+  "KnockbackScale": 0.5,
+  "StartState": "Idle",
+  "Parameters": {
+    "Appearance": {
+      "Value": "KweebecSapling",
+      "Description": "Model to be used"
+    },
+    "GreetRange": {
+      "Value": 4,
+      "Description": "Greet range"
+    },
+    "ViewSector": {
+      "Value": 360,
+      "Description": "View sector"
+    },
+    "MaxSpeed": {
+      "Value": 5,
+      "Description": "Hearing range"
+    },
+    "HotbarItems": {
+      "Value": [],
+      "TypeHint": "String",
+      "Description": "The items this NPC carries in its hotbar"
+    },
+    "PlayerGreetTimeout": {
+      "Value": 120,
+      "Description": "How often the NPC should greet the same player, in seconds"
+    },
+    "GeneralGreetTimeout": {
+      "Value": [
+        4,
+        12
+      ],
+      "Description": "The minimum elapsed time between greets, in seconds"
+    },
+    "GeneralWatchTimeout": {
+      "Value": [
+        4,
+        12
+      ],
+      "Description": "The minimum elapsed time between NPC observations, in seconds"
+    },
+    "GreetAnimation": {
+      "Value": "Alerted",
+      "Description": "The flavor animation the NPC executes when it sees a player"
+    },
+    "IdleAnimation": {
+      "Value": "",
+      "Description": "Persistent animation played on the Status slot during idle; empty means no override"
+    },
+    "WorkLoopEnabled": {
+      "Value": false,
+      "Description": "Whether this building NPC should run a timed work-animation loop when no player is nearby"
+    },
+    "WorkAnimation01": {
+      "Value": "",
+      "Description": "Work animation 1"
+    },
+    "WorkDuration01": {
+      "Value": [1, 1],
+      "Description": "How long work animation 1 should play"
+    },
+    "WorkAnimation02": {
+      "Value": "",
+      "Description": "Work animation 2"
+    },
+    "WorkDuration02": {
+      "Value": [1, 1],
+      "Description": "How long work animation 2 should play"
+    },
+    "WorkAnimation03": {
+      "Value": "",
+      "Description": "Work animation 3"
+    },
+    "WorkDuration03": {
+      "Value": [1, 1],
+      "Description": "How long work animation 3 should play"
+    },
+    "WorkAnimation04": {
+      "Value": "",
+      "Description": "Work animation 4"
+    },
+    "WorkDuration04": {
+      "Value": [1, 1],
+      "Description": "How long work animation 4 should play"
+    },
+    "WorkAnimation05": {
+      "Value": "",
+      "Description": "Work animation 5"
+    },
+    "WorkDuration05": {
+      "Value": [1, 1],
+      "Description": "How long work animation 5 should play"
+    },
+    "WorkAnimation06": {
+      "Value": "",
+      "Description": "Work animation 6"
+    },
+    "WorkDuration06": {
+      "Value": [1, 1],
+      "Description": "How long work animation 6 should play"
+    },
+    "WorkAnimation07": {
+      "Value": "",
+      "Description": "Work animation 7"
+    },
+    "WorkDuration07": {
+      "Value": [1, 1],
+      "Description": "How long work animation 7 should play"
+    },
+    "WorkAnimation08": {
+      "Value": "",
+      "Description": "Work animation 8"
+    },
+    "WorkDuration08": {
+      "Value": [1, 1],
+      "Description": "How long work animation 8 should play"
+    },
+    "WorkAnimation09": {
+      "Value": "",
+      "Description": "Work animation 9"
+    },
+    "WorkDuration09": {
+      "Value": [1, 1],
+      "Description": "How long work animation 9 should play"
+    },
+    "WorkAnimation10": {
+      "Value": "",
+      "Description": "Work animation 10"
+    },
+    "WorkDuration10": {
+      "Value": [1, 1],
+      "Description": "How long work animation 10 should play"
+    },
+    "WorkAnimation11": {
+      "Value": "",
+      "Description": "Work animation 11"
+    },
+    "WorkDuration11": {
+      "Value": [1, 1],
+      "Description": "How long work animation 11 should play"
+    },
+    "WorkAnimation12": {
+      "Value": "",
+      "Description": "Work animation 12"
+    },
+    "WorkDuration12": {
+      "Value": [1, 1],
+      "Description": "How long work animation 12 should play"
+    },
+    "MotionStatic": {
+      "Value": false,
+      "Description": "Whether this NPC will stay in the same place"
+    },
+    "MotionWander": {
+      "Value": false,
+      "Description": "Whether this NPC will wander"
+    },
+    "MotionPath": {
+      "Value": false,
+      "Description": "Whether this NPC will follow a named patrol path"
+    },
+    "MotionPathName": {
+      "Value": "",
+      "Description": "The name of the patrol path this NPC will follow"
+    },
+    "MotionPathRange": {
+      "Value": 20,
+      "Description": "The max range at which the NPC can detect paths"
+    },
+    "MotionPathShape": {
+      "Value": "Line",
+      "Description": "The shape of the path the NPC will follow"
+    },
+    "MotionWanderWalkTime": {
+      "Value": [
+        4,
+        6
+      ],
+      "Description": "How long the NPC will wander around for, in seconds"
+    },
+    "MotionWanderStopTime": {
+      "Value": [
+        6,
+        12
+      ],
+      "Description": "How long the NPC will rest for, in seconds"
+    },
+    "MotionWanderRadius": {
+      "Value": 8,
+      "Description": "The radius of the circle the NPC will wander inside of"
+    },
+    "DeathParticles": {
+      "Value": "Effect_Death",
+      "Description": "The particle system that spawns when the NPC\u0027s corpse disappears."
+    },
+    "DropDeathItemsInstantly": {
+      "Value": false,
+      "Description": "Whether the NPC\u0027s drop list should be executed when the NPC dies. If set to false, items drop when the corpse disappears."
+    },
+    "DeathAnimationTime": {
+      "Value": 2,
+      "Description": "The time it takes for this NPC\u0027s corpse to disappear."
+    },
+    "IsMemory": {
+      "Value": false,
+      "Description": "Defines if the NPC is a memory"
+    },
+    "MemoriesCategory": {
+      "Value": "Other",
+      "Description": "Defines the category of the memory"
+    },
+    "MemoriesNameOverride": {
+      "Value": "",
+      "Description": "Overrides the memory name if set"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Template.name",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "IsMemory": {
+    "Compute": "IsMemory"
+  },
+  "MemoriesCategory": {
+    "Compute": "MemoriesCategory"
+  },
+  "MemoriesNameOverride": {
+    "Compute": "MemoriesNameOverride"
+  },
+  "Invulnerable": true,
+  "MaxHealth": 1,
+  "Appearance": {
+    "Compute": "Appearance"
+  },
+  "HotbarItems": {
+    "Compute": "HotbarItems"
+  },
+  "DisableDamageGroups": [
+    "Self"
+  ],
+  "DefaultPlayerAttitude": "Neutral",
+  "DeathParticles": {
+    "Compute": "DeathParticles"
+  },
+  "DropDeathItemsInstantly": {
+    "Compute": "DropDeathItemsInstantly"
+  },
+  "DeathAnimationTime": {
+    "Compute": "DeathAnimationTime"
+  },
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "Gravity": 10,
+      "MaxFallSpeed": 8,
+      "Acceleration": 10,
+      "MaxRotationSpeed": 180,
+      "MaxClimbHeight": 0.5
+    }
+  ],
+  "Instructions": [
+    {
+      "Continue": true,
+      "Instructions": [
+        {
+          "Continue": true,
+          "Sensor": { "Type": "Any", "Once": true },
+          "Actions": [
+            { "Type": "Inventory", "Operation": "EquipHotbar", "Slot": 0, "UseTarget": false },
+            { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "IdleAnimation" } }
+          ]
+        }
+      ]
+    },
+    {
+      "Instructions": [
+        {
+          "$Comment": "Start a timer to prevent the NPC from spamming greetings",
+          "Sensor": {
+            "Type": "Any",
+            "Once": true
+          },
+          "Actions": [
+            {
+              "Type": "TimerStart",
+              "Name": "Greet",
+              "StartValueRange": [
+                1,
+                1
+              ],
+              "RestartValueRange": {
+                "Compute": "GeneralGreetTimeout"
+              }
+            },
+            {
+              "Type": "TimerStart",
+              "Name": "Watch",
+              "StartValueRange": [
+                1,
+                1
+              ],
+              "RestartValueRange": {
+                "Compute": "GeneralWatchTimeout"
+              }
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Idle"
+          },
+          "Instructions": [
+            {
+              "$Comment": "Work-loop NPCs stop working and watch any nearby player",
+              "Enabled": {
+                "Compute": "WorkLoopEnabled"
+              },
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  { "Type": "Flag", "Name": "WorkCompleted", "Set": true },
+                  {
+                    "Type": "Mob",
+                    "GetPlayers": true,
+                    "GetNPCs": false,
+                    "Range": {
+                      "Compute": "GreetRange"
+                    },
+                    "LockOnTarget": true,
+                    "Filters": [
+                      {
+                        "Type": "ViewSector",
+                        "ViewSector": {
+                          "Compute": "ViewSector"
+                        }
+                      },
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "HeadMotion": {
+                "Type": "Watch"
+              },
+              "Actions": [
+                {
+                  "Type": "PlayAnimation",
+                  "Slot": "Status",
+                  "Animation": {
+                    "Compute": "IdleAnimation"
+                  }
+                },
+                {
+                  "Type": "ResetInstructions",
+                  "Instructions": [
+                    "BuildingNpcWorkLoop"
+                  ]
+                }
+              ]
+            },
+            {
+              "$Comment": "Greet an unknown player",
+              "Sensor": {
+                "Type": "State",
+                "State": ".Greet"
+              },
+              "Instructions": [
+                {
+                  "$Comment": "Go back to idle if target is lost",
+                  "Sensor": {
+                    "Type": "Not",
+                    "Sensor": {
+                      "Type": "Target",
+                      "Range": {
+                        "Compute": "GreetRange"
+                      }
+                    }
+                  },
+                  "Actions": [
+                    {
+                      "Type": "PlayAnimation",
+                      "Slot": "Status",
+                      "Animation": {
+                        "Compute": "IdleAnimation"
+                      }
+                    },
+                    {
+                      "Type": "TimerRestart",
+                      "Name": "Greet"
+                    },
+                    {
+                      "Type": "State",
+                      "State": ".Default"
+                    }
+                  ]
+                },
+                {
+                  "$Comment": "Greet the target within the defined range",
+                  "Sensor": {
+                    "Type": "Target",
+                    "Range": {
+                      "Compute": "GreetRange"
+                    }
+                  },
+                  "HeadMotion": {
+                    "Type": "Watch"
+                  },
+                  "ActionsBlocking": true,
+                  "Actions": [
+                    {
+                      "Type": "OverrideAttitude",
+                      "Attitude": "Friendly",
+                      "Duration": {
+                        "Compute": "PlayerGreetTimeout"
+                      }
+                    },
+                    {
+                      "Type": "PlayAnimation",
+                      "Slot": "Status",
+                      "Animation": {
+                        "Compute": "GreetAnimation"
+                      }
+                    },
+                    {
+                      "Type": "Timeout",
+                      "Delay": [
+                        2,
+                        3
+                      ]
+                    },
+                    {
+                      "Type": "PlayAnimation",
+                      "Slot": "Status",
+                      "Animation": {
+                        "Compute": "IdleAnimation"
+                      }
+                    },
+                    {
+                      "Type": "PlayAnimation",
+                      "Slot": "Status",
+                      "Animation": {
+                        "Compute": "IdleAnimation"
+                      }
+                    },
+                    {
+                      "Type": "Timeout",
+                      "Delay": [
+                        1,
+                        2
+                      ]
+                    },
+                    {
+                      "Type": "TimerRestart",
+                      "Name": "Greet"
+                    },
+                    {
+                      "$Comment": "Prevent an instant greet -\u003E watch interaction",
+                      "Type": "TimerRestart",
+                      "Name": "Watch"
+                    },
+                    {
+                      "Type": "State",
+                      "State": ".Default"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$Comment": "Watch a player",
+              "Sensor": {
+                "Type": "State",
+                "State": ".Watch"
+              },
+              "Instructions": [
+                {
+                  "$Comment": "Go back to idle if target is lost",
+                  "Sensor": {
+                    "Type": "Not",
+                    "Sensor": {
+                      "Type": "Target",
+                      "Range": {
+                        "Compute": "GreetRange"
+                      }
+                    }
+                  },
+                  "Actions": [
+                    {
+                      "Type": "TimerRestart",
+                      "Name": "Watch"
+                    },
+                    {
+                      "Type": "State",
+                      "State": ".Default"
+                    }
+                  ]
+                },
+                {
+                  "$Comment": "Watch the target within the defined range",
+                  "Sensor": {
+                    "Type": "Target",
+                    "Range": {
+                      "Compute": "GreetRange"
+                    }
+                  },
+                  "HeadMotion": {
+                    "Type": "Watch"
+                  },
+                  "ActionsBlocking": true,
+                  "Actions": [
+                    {
+                      "Type": "Timeout",
+                      "Delay": [
+                        3,
+                        6
+                      ]
+                    },
+                    {
+                      "Type": "TimerRestart",
+                      "Name": "Watch"
+                    },
+                    {
+                      "Type": "State",
+                      "State": ".Default"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$Comment": "Reset animations on the way out from the substates, or restore IdleAnimation if set",
+              "Continue": true,
+              "Sensor": {
+                "Type": "Any"
+              },
+              "Actions": [
+                {
+                  "Type": "PlayAnimation",
+                  "Slot": "Status",
+                  "Animation": {
+                    "Compute": "IdleAnimation"
+                  }
+                }
+              ]
+            },
+            {
+              "$Comment": "Greet a nearby, unknown player",
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  {
+                    "Type": "Mob",
+                    "GetPlayers": true,
+                    "GetNPCs": false,
+                    "Range": {
+                      "Compute": "GreetRange"
+                    },
+                    "LockOnTarget": true,
+                    "Filters": [
+                      {
+                        "Type": "Attitude",
+                        "Attitudes": [
+                          "Neutral"
+                        ]
+                      },
+                      {
+                        "Type": "ViewSector",
+                        "ViewSector": {
+                          "Compute": "ViewSector"
+                        }
+                      },
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Timer",
+                    "State": "Stopped",
+                    "Name": "Greet"
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": ".Greet"
+                }
+              ]
+            },
+            {
+              "$Comment": "Look at a nearby, known player",
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  {
+                    "Type": "Mob",
+                    "GetPlayers": true,
+                    "GetNPCs": false,
+                    "Range": {
+                      "Compute": "GreetRange"
+                    },
+                    "LockOnTarget": true,
+                    "Filters": [
+                      {
+                        "Type": "Attitude",
+                        "Attitudes": [
+                          "Friendly"
+                        ]
+                      },
+                      {
+                        "Type": "ViewSector",
+                        "ViewSector": {
+                          "Compute": "ViewSector"
+                        }
+                      },
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Timer",
+                    "State": "Stopped",
+                    "Name": "Watch"
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": ".Watch"
+                }
+              ]
+            },
+            {
+              "$Comment": "Run configured work animations while no player is nearby",
+              "Name": "BuildingNpcWorkLoop",
+              "Enabled": {
+                "Compute": "WorkLoopEnabled"
+              },
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  { "Type": "Flag", "Name": "WorkCompleted", "Set": true },
+                  {
+                    "Type": "Not",
+                    "Sensor": {
+                      "Type": "Mob",
+                      "GetPlayers": true,
+                      "GetNPCs": false,
+                      "Range": {
+                        "Compute": "GreetRange"
+                      },
+                      "LockOnTarget": true,
+                      "Filters": [
+                        {
+                          "Type": "ViewSector",
+                          "ViewSector": {
+                            "Compute": "ViewSector"
+                          }
+                        },
+                        {
+                          "Type": "LineOfSight"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              "ActionsBlocking": true,
+              "Actions": [
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation01)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation01" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation01)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration01" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation01)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation02)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation02" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation02)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration02" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation02)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation03)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation03" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation03)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration03" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation03)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation04)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation04" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation04)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration04" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation04)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation05)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation05" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation05)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration05" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation05)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation06)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation06" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation06)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration06" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation06)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation07)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation07" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation07)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration07" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation07)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation08)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation08" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation08)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration08" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation08)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation09)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation09" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation09)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration09" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation09)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation10)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation10" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation10)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration10" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation10)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation11)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation11" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation11)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration11" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation11)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Enabled": { "Compute": "!isEmpty(WorkAnimation12)" } },
+                { "Type": "PlayAnimation", "Slot": "Status", "Animation": { "Compute": "WorkAnimation12" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation12)" } },
+                { "Type": "Timeout", "Delay": { "Compute": "WorkDuration12" }, "Enabled": { "Compute": "!isEmpty(WorkAnimation12)" } },
+                {
+                  "Type": "ResetInstructions",
+                  "Instructions": [
+                    "BuildingNpcWorkLoop"
+                  ]
+                }
+              ]
+            },
+            {
+              "$Comment": "Execute motions depending on the configured flags",
+              "Type": "Random",
+              "ExecuteFor": [
+                15,
+                20
+              ],
+              "Instructions": [
+                {
+                  "Enabled": {
+                    "Compute": "MotionWander"
+                  },
+                  "BodyMotion": {
+                    "Type": "Sequence",
+                    "Looped": true,
+                    "Motions": [
+                      {
+                        "Type": "Timer",
+                        "Time": {
+                          "Compute": "MotionWanderWalkTime"
+                        },
+                        "Motion": {
+                          "Type": "WanderInCircle",
+                          "Radius": {
+                            "Compute": "MotionWanderRadius"
+                          },
+                          "RelativeSpeed": 0.4,
+                          "DesiredAltitudeWeight": 1
+                        }
+                      },
+                      {
+                        "Type": "Timer",
+                        "Time": {
+                          "Compute": "MotionWanderStopTime"
+                        },
+                        "Motion": {
+                          "Type": "Nothing"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "Enabled": {
+                    "Compute": "MotionPath \u0026\u0026 !isEmpty(MotionPathName)"
+                  },
+                  "Sensor": {
+                    "Type": "Path",
+                    "Path": {
+                      "Compute": "MotionPathName"
+                    },
+                    "Range": {
+                      "Compute": "MotionPathRange"
+                    }
+                  },
+                  "BodyMotion": {
+                    "Type": "Path",
+                    "MinRelSpeed": 0.18,
+                    "MaxRelSpeed": 0.25,
+                    "Shape": {
+                      "Compute": "MotionPathShape"
+                    }
+                  }
+                },
+                {
+                  "Enabled": {
+                    "Compute": "MotionStatic"
+                  },
+                  "BodyMotion": {
+                    "Type": "Nothing"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  }
+}

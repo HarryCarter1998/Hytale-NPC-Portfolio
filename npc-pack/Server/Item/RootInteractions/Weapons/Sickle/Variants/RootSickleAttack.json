@@ -1,0 +1,7 @@
+{
+  "ClickQueuingTimeout": 0,
+  "RequireNewClick": false,
+  "Interactions": [
+    "SickleAttack"
+  ]
+}

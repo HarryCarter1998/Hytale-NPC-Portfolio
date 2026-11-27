@@ -1,0 +1,30 @@
+{
+  "Type": "Simple",
+  "$Comment": "Player sword Down swing timing; the hit lands on the assigned animal in-chain (NPC selector hit forks never run)",
+  "Effects": {
+    "ItemAnimationId": "SwingDownStrong",
+    "WorldSoundEventId": "SFX_Sword_T2_Swing_Down",
+    "LocalSoundEventId": "SFX_Sword_T2_Swing_Down_Local"
+  },
+  "RunTime": 0.467,
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Swing_Down_Damage",
+        "DefaultOk": true,
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Sword_Primary_Swing_Down_Damage"
+          ]
+        }
+      },
+      {
+        "Type": "Simple",
+        "$Comment": "Recovery to the player swing length",
+        "RunTime": 0.283
+      }
+    ]
+  }
+}

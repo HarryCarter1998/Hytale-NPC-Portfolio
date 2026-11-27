@@ -1,0 +1,8 @@
+{
+  "Type": "Chaining",
+  "ChainingAllowance": 3,
+  "Next": [
+    "SickleSwingLeft",
+    "SickleSwingRight"
+  ]
+}

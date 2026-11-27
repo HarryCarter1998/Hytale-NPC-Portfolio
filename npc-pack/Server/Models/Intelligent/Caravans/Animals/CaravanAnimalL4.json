@@ -1,0 +1,87 @@
+{
+  "HitBox": {
+    "Max": {
+      "X": 0.3,
+      "Y": 1.2,
+      "Z": 0.3
+    },
+    "Min": {
+      "X": -0.3,
+      "Y": 0,
+      "Z": -0.3
+    }
+  },
+  "Model": "NPC/Caravans/Animals/L4_Courser/Courser.blockymodel",
+  "Texture": "NPC/Caravans/Animals/L4_Courser/Courser_Texture.png",
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/Idle.blockyanim"
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/Walk.blockyanim",
+          "SoundEventId": "SFX_Horse_Idle",
+          "Speed": 1
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/WalkBackward.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/Run.blockyanim",
+          "SoundEventId": "SFX_Horse_Run",
+          "Speed": 1
+        }
+      ]
+    },
+    "Fall": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/Fall.blockyanim",
+          "BlendingDuration": 0.4,
+          "Looping": true
+        }
+      ]
+    },
+    "Spawn": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/Fall.blockyanim",
+          "BlendingDuration": 0,
+          "Looping": false,
+          "SoundEventId": "SFX_Horse_Idle"
+        }
+      ]
+    },
+    "Laydown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/Laydown.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "FlagWave": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L4_Courser/FlagWave.blockyanim",
+          "Looping": true,
+          "Speed": 1
+        }
+      ]
+    }
+  }
+}

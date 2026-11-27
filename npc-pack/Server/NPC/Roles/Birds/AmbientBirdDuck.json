@@ -1,0 +1,25 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Duck",
+    "FlockArray": [
+      "AmbientBirdDuck"
+    ],
+    "DropList": "",
+    "MaxHealth": 25,
+    "WanderRadius": 15,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "MemoriesNameOverride": "Duck",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Duck.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

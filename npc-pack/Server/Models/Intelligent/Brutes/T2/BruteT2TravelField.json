@@ -1,0 +1,53 @@
+{
+  "Parent": "BruteT2",
+  "AnimationSets": {
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Outlander_Brute/Animations/Default/Walk.blockyanim",
+          "Speed": 0.4,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Outlander_Brute/Animations/Default/Walk_Backward.blockyanim",
+          "Speed": 0.4,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Outlander_Brute/Animations/Default/Walk.blockyanim",
+          "Speed": 0.4,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "RunBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Outlander_Brute/Animations/Default/Walk_Backward.blockyanim",
+          "Speed": 0.4,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    }
+  }
+}

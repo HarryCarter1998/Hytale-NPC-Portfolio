@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Archer",
+  "Modify": {
+    "Appearance": "ArcherT0TravelNode",
+    "MaxSpeed": 5.0,
+    "RunThreshold": 0.0
+  }
+}

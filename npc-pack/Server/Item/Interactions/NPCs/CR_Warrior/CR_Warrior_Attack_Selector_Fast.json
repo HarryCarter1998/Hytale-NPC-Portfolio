@@ -1,0 +1,36 @@
+{
+  "$Comment": "Hit window is the blade strike (frames 10-15 of 25) of the warrior swing; the swing interactions wait until frame 10 before this runs. Every RunTime is scaled with the matching CR_Warrior_Sword tempo variant Speed.",
+  "Type": "Selector",
+  "RunTime": 0.54,
+  "Selector": {
+    "Id": "Horizontal",
+    "Direction": "ToLeft",
+    "TestLineOfSight": true,
+    "ExtendTop": 0.5,
+    "ExtendBottom": 0.5,
+    "StartDistance": 0.1,
+    "EndDistance": 3.5,
+    "Length": 30,
+    "RollOffset": 0,
+    "YawStartOffset": -15
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "DefaultValue": {
+          "Interactions": [
+            "NPC_Attack_Melee_Damage"
+          ]
+        },
+        "Var": "Melee_Damage"
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "$Comment": "Pad the interaction length",
+    "RunTime": 1.08,
+    "Next": "Hit_Interrupt_Finish_Protected_Attack"
+  }
+}

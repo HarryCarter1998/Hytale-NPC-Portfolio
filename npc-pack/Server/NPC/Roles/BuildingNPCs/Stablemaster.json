@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateSeatedNPC",
+  "Modify": {
+    "Appearance": "Stablemaster",
+    "GreetAnimation": "Sit",
+    "IdleAnimation": "Sit",
+    "MotionWander": false,
+    "MotionStatic": true,
+    "MotionWanderRadius": 10,
+    "IsMemory": false,
+    "MemoriesCategory": "Kweebec",
+    "MemoriesNameOverride": "Stablemaster",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Stablemaster.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

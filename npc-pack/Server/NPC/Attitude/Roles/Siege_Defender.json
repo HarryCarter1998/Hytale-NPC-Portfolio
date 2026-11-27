@@ -1,0 +1,10 @@
+{
+  "Groups": {
+    "Friendly": [
+      "Siege_Defender"
+    ],
+    "Hostile": [
+      "Siege_Attacker"
+    ]
+  }
+}

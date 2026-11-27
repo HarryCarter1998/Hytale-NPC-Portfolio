@@ -1,0 +1,23 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Swimming_Passive",
+  "Modify": {
+    "Appearance": "Frostgill",
+    "FlockArray": [
+      "AmbientFishFrostgill"
+    ],
+    "DropList": "",
+    "MaxHealth": 81,
+    "IsMemory": false,
+    "MemoriesCategory": "Freshwater",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Frostgill.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

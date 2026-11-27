@@ -1,0 +1,40 @@
+{
+  "Interactions": [
+    {
+      "Type": "Chaining",
+      "ChainId": "BruteSlashes",
+      "ChainingAllowance": 15,
+      "Next": [
+        "CR_Brute_Swing_Left",
+        "CR_Brute_Swing_Right_Fast",
+        "CR_Brute_Spin_Slow",
+        "CR_Brute_Ground_Slam",
+        "CR_Brute_Spin_Slow",
+        "CR_Brute_Stomp_Fast",
+        "CR_Brute_Spin_Heavy",
+        "CR_Brute_Clap_Slow",
+        "CR_Brute_Swing_Left_Slow",
+        "CR_Brute_Swing_Right",
+        "CR_Brute_Spin_Fast",
+        "CR_Brute_Ground_Slam_Slow",
+        "CR_Brute_Spin_Fast",
+        "CR_Brute_Stomp",
+        "CR_Brute_Spin_Heavy_Slow",
+        "CR_Brute_Clap_Fast",
+        "CR_Brute_Swing_Left_Fast",
+        "CR_Brute_Swing_Right_Slow",
+        "CR_Brute_Spin",
+        "CR_Brute_Ground_Slam_Fast",
+        "CR_Brute_Spin",
+        "CR_Brute_Stomp_Slow",
+        "CR_Brute_Spin_Heavy_Fast",
+        "CR_Brute_Clap"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

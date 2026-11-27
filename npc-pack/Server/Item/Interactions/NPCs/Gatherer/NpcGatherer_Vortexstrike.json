@@ -1,0 +1,27 @@
+{
+  "Type": "StatsCondition",
+  "$Comment": "Player signature gate (Weapon_Sword_Signature_Vortexstrike): full bar casts and spends 100%; not full falls back to a normal swing",
+  "Costs": {
+    "SignatureEnergy": 100
+  },
+  "ValueType": "Percent",
+  "Failed": "NpcGatherer_Sword_Combo",
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "NpcGatherer_Vortexstrike_Spin",
+      {
+        "Type": "Simple",
+        "RunTime": 0.15
+      },
+      "NpcGatherer_Vortexstrike_Stab",
+      {
+        "Type": "ChangeStat",
+        "StatModifiers": {
+          "SignatureEnergy": -100
+        },
+        "ValueType": "Percent"
+      }
+    ]
+  }
+}

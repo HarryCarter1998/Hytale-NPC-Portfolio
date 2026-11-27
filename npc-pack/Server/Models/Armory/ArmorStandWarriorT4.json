@@ -1,0 +1,47 @@
+{
+  "Parent": "Mannequin",
+  "Model": "NPC/ArmorStand/Model.blockymodel",
+  "Texture": "NPC/MISC/Mannequin/Models/Model_Default.png",
+  "DefaultAttachments": [
+    {
+      "Model": "NPC/Units/Warrior/T4/WarriorT4Head.blockymodel",
+      "Texture": "NPC/Units/Warrior/T4/WarriorT4Armour_Texture.png"
+    },
+    {
+      "Model": "NPC/Units/Warrior/T4/WarriorT4Chest.blockymodel",
+      "Texture": "NPC/Units/Warrior/T4/WarriorT4Armour_Texture.png"
+    },
+    {
+      "Model": "NPC/Units/Warrior/T4/WarriorT4Hands.blockymodel",
+      "Texture": "NPC/Units/Warrior/T4/WarriorT4Armour_Texture.png"
+    },
+    {
+      "Model": "NPC/Units/Warrior/T4/WarriorT4Legs.blockymodel",
+      "Texture": "NPC/Units/Warrior/T4/WarriorT4Armour_Texture.png"
+    }
+  ],
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": true,
+          "Speed": 0.01
+        }
+      ]
+    },
+    "IdlePassive": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": true,
+          "Speed": 0.01
+        }
+      ],
+      "NextAnimationDelay": {
+        "Min": 30,
+        "Max": 60
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Crow",
+    "FlockArray": [
+      "AmbientBirdCrow"
+    ],
+    "DropList": "",
+    "MaxHealth": 20,
+    "WanderRadius": 15,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Crow.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

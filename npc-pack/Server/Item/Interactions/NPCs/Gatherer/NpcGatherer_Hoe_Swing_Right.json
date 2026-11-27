@@ -1,0 +1,36 @@
+{
+  "Type": "Simple",
+  "$Comment": "Player HoeSwingRight timing (hit at .2s, .334s swing) with the block break in the main chain instead of a fork",
+  "Effects": {
+    "ItemAnimationId": "SwingRight",
+    "WorldSoundEventId": "SFX_Tool_T1_Swing",
+    "Trails": [
+      {
+        "PositionOffset": {
+          "X": 0.5,
+          "Y": -0.3,
+          "Z": 0
+        },
+        "RotationOffset": {
+          "Pitch": 90,
+          "Roll": 0,
+          "Yaw": 0
+        },
+        "TargetNodeName": "Handle",
+        "TrailId": "Small_Default"
+      }
+    ]
+  },
+  "RunTime": 0.2,
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "Block_Break",
+      {
+        "Type": "Simple",
+        "$Comment": "Recovery to the player swing length",
+        "RunTime": 0.134
+      }
+    ]
+  }
+}

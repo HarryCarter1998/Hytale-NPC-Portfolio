@@ -1,0 +1,23 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Swimming_Passive",
+  "Modify": {
+    "Appearance": "Pufferfish",
+    "FlockArray": [
+      "AmbientFishPufferfish"
+    ],
+    "DropList": "",
+    "MaxHealth": 38,
+    "IsMemory": false,
+    "MemoriesCategory": "Freshwater",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Pufferfish.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

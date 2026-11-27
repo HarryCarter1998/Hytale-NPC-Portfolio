@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Archer",
+  "Modify": {
+    "Appearance": "ArcherT0TravelField",
+    "MaxSpeed": 1.0,
+    "RunThreshold": 1.0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    "SiegeMage_Cast_Shoot_Slow"
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

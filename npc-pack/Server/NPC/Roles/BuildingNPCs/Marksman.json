@@ -1,0 +1,36 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateBuildingNPC",
+  "Modify": {
+    "Appearance": "ArcheryRangeNPC",
+    "HotbarItems": ["ToolBow"],
+    "GreetAnimation": "",
+    "WorkLoopEnabled": true,
+    "WorkAnimation01": "BowWork",
+    "WorkDuration01": [4.0, 4.5],
+    "WorkAttackEnabled": false,
+    "WorkAttack": "Marksman_Bow_Shoot",
+    "MotionWander": false,
+    "MotionWanderRadius": 10,
+    "IsMemory": false,
+    "MemoriesCategory": "Human",
+    "MemoriesNameOverride": "Marksman",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "WorkLoopEnabled": {
+      "Value": true,
+      "Description": "Whether this building NPC should run a timed work-animation loop when no player is nearby"
+    },
+    "WorkAttackEnabled": {
+      "Value": false,
+      "Description": "Disabled: BuildingNpcTargetPracticeSystem owns every aimed shot (the template attack is un-aimed)"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Marksman.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

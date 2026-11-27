@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    "SiegeArcher_Bow_Shoot"
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

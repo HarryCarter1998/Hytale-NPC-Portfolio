@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Brute",
+  "Modify": {
+    "MaxSpeed": 1.0,
+    "RunThreshold": 1.0,
+    "Appearance": "BruteT0TravelField"
+  }
+}

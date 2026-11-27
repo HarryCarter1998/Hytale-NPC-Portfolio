@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Hawk",
+    "FlockArray": [
+      "AmbientBirdHawk"
+    ],
+    "DropList": "",
+    "MaxHealth": 38,
+    "WanderRadius": 15,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Hawk.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

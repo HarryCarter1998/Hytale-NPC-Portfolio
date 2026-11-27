@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Squire",
+  "Modify": {
+    "Appearance": "SquireT0TravelField",
+    "MaxSpeed": 1.0,
+    "RunThreshold": 1.0
+  }
+}

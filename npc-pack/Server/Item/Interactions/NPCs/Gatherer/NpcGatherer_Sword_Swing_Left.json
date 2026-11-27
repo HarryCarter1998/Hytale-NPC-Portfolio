@@ -1,0 +1,30 @@
+{
+  "Type": "Simple",
+  "$Comment": "Player sword Left swing timing; the hit lands on the assigned animal in-chain (NPC selector hit forks never run)",
+  "Effects": {
+    "ItemAnimationId": "SwingLeft",
+    "WorldSoundEventId": "SFX_Sword_T2_Swing",
+    "LocalSoundEventId": "SFX_Sword_T2_Swing_RL_Local"
+  },
+  "RunTime": 0.142,
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Swing_Left_Damage",
+        "DefaultOk": true,
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Sword_Primary_Swing_Left_Damage"
+          ]
+        }
+      },
+      {
+        "Type": "Simple",
+        "$Comment": "Recovery to the player swing length",
+        "RunTime": 0.192
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Parent": "MageT0",
+  "AnimationSets": {
+    "Walk": { "Animations": [{ "Animation": "Characters/Animations/Default/Walk.blockyanim", "Speed": 1.0, "FootstepIntervals": [25, 75] }] },
+    "WalkBackward": { "Animations": [{ "Animation": "Characters/Animations/Default/Walk_Backward.blockyanim", "Speed": 1.0, "FootstepIntervals": [25, 75] }] },
+    "Run": { "Animations": [{ "Animation": "Characters/Animations/Default/Walk.blockyanim", "Speed": 1.0, "FootstepIntervals": [25, 75] }] },
+    "RunBackward": { "Animations": [{ "Animation": "Characters/Animations/Default/Walk_Backward.blockyanim", "Speed": 1.0, "FootstepIntervals": [25, 75] }] }
+  }
+}

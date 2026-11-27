@@ -1,0 +1,23 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Swimming_Passive",
+  "Modify": {
+    "Appearance": "Piranha",
+    "FlockArray": [
+      "AmbientFishPiranha"
+    ],
+    "DropList": "",
+    "MaxHealth": 38,
+    "IsMemory": false,
+    "MemoriesCategory": "Freshwater",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Piranha.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

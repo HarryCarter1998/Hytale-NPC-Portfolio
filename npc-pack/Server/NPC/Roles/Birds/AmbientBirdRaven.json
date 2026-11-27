@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Raven",
+    "FlockArray": [
+      "AmbientBirdRaven"
+    ],
+    "DropList": "",
+    "MaxHealth": 49,
+    "WanderRadius": 15,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Raven.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

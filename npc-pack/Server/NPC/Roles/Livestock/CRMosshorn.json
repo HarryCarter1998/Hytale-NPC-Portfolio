@@ -1,0 +1,65 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_CR_Livestock",
+  "Modify": {
+    "Appearance": "MosshornSmall",
+    "AttitudeGroup": "PreyBig",
+    "FlockArray": [
+      "CRMosshorn"
+    ],
+    "GrazingBlockSet": "CRLivestockNoBlocks",
+    "FoodBlockSet": "CRLivestockNoBlocks",
+    "AttractiveItemSet": [
+      "Plant_Crop_Lettuce_Item"
+    ],
+    "AttractiveItemSetParticles": "Want_Food_Lettuce",
+    "DropList": "AnimalDroplist",
+    "MaxHealth": 14,
+    "MaxSpeed": 8.4,
+    "MaxRotationSpeed": 200,
+    "ViewRange": 20,
+    "ViewSector": 260,
+    "HearingRange": 9,
+    "Timid": true,
+    "FleeBurstSpeed": 1,
+    "FleeTiredSpeed": 0.381,
+    "FleeBurstDuration": [
+      "PT1M",
+      "PT1M30S"
+    ],
+    "FleeHoldDirectionTimeRange": [
+      3,
+      6
+    ],
+    "FleeDirectionJitter": 20,
+    "FleeErraticExtraJitter": 25,
+    "PanicRadius": 24,
+    "PanicSpeed": 0.833,
+    "WanderSpeed": 0.086,
+    "FoodSeekSpeed": 0.286,
+    "AlertedApproachSpeed": 0.19,
+    "AlertedFleeSpeed": 0.238,
+    "ReturnHomeSpeed": 0.19,
+    "AlertedRange": 17,
+    "AlertedActionRange": 7,
+    "AbsoluteDetectionRange": 2,
+    "DayTimePeriod": [
+      0,
+      24
+    ],
+    "DayTimeNapWeight": 0,
+    "IsTameable": false,
+    "TameRoleChange": "Tamed_Sheep",
+    "IsMemory": false,
+    "MemoriesNameOverride": "SSCow",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Cow.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

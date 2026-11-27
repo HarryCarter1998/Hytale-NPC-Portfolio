@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Mage",
+  "Modify": {
+    "Appearance": "MageT0TravelField",
+    "MaxSpeed": 1.0,
+    "RunThreshold": 1.0
+  }
+}

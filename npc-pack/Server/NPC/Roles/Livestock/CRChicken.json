@@ -1,0 +1,68 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_CR_Livestock",
+  "Modify": {
+    "Appearance": "ChickenBig",
+    "AttitudeGroup": "PreyBig",
+    "FlockArray": [
+      "CRChicken"
+    ],
+    "GrazingBlockSet": "CRLivestockNoBlocks",
+    "FoodBlockSet": "CRLivestockNoBlocks",
+    "AttractiveItemSet": [
+      "Plant_Crop_Turnip_Item"
+    ],
+    "AttractiveItemSetParticles": "Want_Food_Turnip",
+    "DropList": "AnimalDroplist",
+    "MaxHealth": 14,
+    "MaxSpeed": 7.8,
+    "MaxRotationSpeed": 480,
+    "ViewRange": 18,
+    "ViewSector": 220,
+    "HearingRange": 9,
+    "Timid": true,
+    "AttackWhenStartled": true,
+    "Attack": "Root_NPC_Attack_Melee",
+    "AttackRange": 5,
+    "FleeBurstSpeed": 1,
+    "FleeTiredSpeed": 0.385,
+    "FleeBurstDuration": [
+      "PT1M",
+      "PT1M30S"
+    ],
+    "FleeHoldDirectionTimeRange": [
+      1,
+      2.5
+    ],
+    "FleeDirectionJitter": 65,
+    "FleeErraticExtraJitter": 75,
+    "PanicRadius": 16,
+    "PanicSpeed": 0.872,
+    "WanderSpeed": 0.092,
+    "FoodSeekSpeed": 0.308,
+    "AlertedApproachSpeed": 0.205,
+    "AlertedFleeSpeed": 0.256,
+    "ReturnHomeSpeed": 0.205,
+    "AlertedRange": 17,
+    "AlertedActionRange": 6,
+    "AbsoluteDetectionRange": 2,
+    "DayTimePeriod": [
+      0,
+      24
+    ],
+    "DayTimeNapWeight": 0,
+    "IsTameable": false,
+    "TameRoleChange": "Tamed_Pig",
+    "IsMemory": false,
+    "MemoriesNameOverride": "SSPig",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Pig.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

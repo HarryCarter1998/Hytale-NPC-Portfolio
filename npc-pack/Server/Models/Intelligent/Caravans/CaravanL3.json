@@ -1,0 +1,2328 @@
+{
+  "Model": "NPC/Caravans/Animals/L3_CoachHorse/CoachHorse.blockymodel",
+  "Texture": "NPC/Caravans/Animals/L3_CoachHorse/CoachHorse_Texture.png",
+  "EyeHeight": 1.9,
+  "MinScale": 1,
+  "MaxScale": 1,
+  "HitBox": {
+    "Max": {
+      "X": 0.3,
+      "Y": 1.2,
+      "Z": 0.3
+    },
+    "Min": {
+      "X": -0.3,
+      "Y": 0,
+      "Z": -0.3
+    }
+  },
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/Idle.blockyanim"
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/Walk.blockyanim",
+          "SoundEventId": "SFX_Horse_Idle",
+          "Speed": 1.6
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/WalkBackward.blockyanim",
+          "Speed": 1.6
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/Run.blockyanim",
+          "SoundEventId": "SFX_Horse_Run",
+          "Speed": 0.32
+        }
+      ]
+    },
+    "Fall": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/Fall.blockyanim",
+          "BlendingDuration": 0.4,
+          "Looping": true
+        }
+      ]
+    },
+    "Spawn": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/Fall.blockyanim",
+          "BlendingDuration": 0,
+          "Looping": false,
+          "SoundEventId": "SFX_Horse_Idle"
+        }
+      ]
+    },
+    "Laydown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/Laydown.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "FlagWave": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L3_CoachHorse/FlagWave.blockyanim",
+          "Looping": true,
+          "Speed": 1
+        }
+      ]
+    }
+  },
+  "RandomAttachmentSets": {
+    "Wagon": {
+      "L0Closed": {
+        "Model": "NPC/Caravans/Wagons/L0/WagonL0_Closed.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L0/WagonL0_Texture.png"
+      },
+      "L0Open": {
+        "Model": "NPC/Caravans/Wagons/L0/WagonL0_Open.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L0/WagonL0_Texture.png"
+      },
+      "L1Closed": {
+        "Model": "NPC/Caravans/Wagons/L1/WagonL1_Closed.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L1/WagonL1_Texture.png"
+      },
+      "L1Open": {
+        "Model": "NPC/Caravans/Wagons/L1/WagonL1_Open.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L1/WagonL1_Texture.png"
+      },
+      "L2Closed": {
+        "Model": "NPC/Caravans/Wagons/L2/WagonL2_Closed.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L2/WagonL2_Texture.png"
+      },
+      "L2Open": {
+        "Model": "NPC/Caravans/Wagons/L2/WagonL2_Open.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L2/WagonL2_Texture.png"
+      },
+      "L3Closed": {
+        "Model": "NPC/Caravans/Wagons/L3/WagonL3_Closed.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L3/WagonL3_Texture.png"
+      },
+      "L3Open": {
+        "Model": "NPC/Caravans/Wagons/L3/WagonL3_Open.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L3/WagonL3_Texture.png"
+      },
+      "L4Closed": {
+        "Model": "NPC/Caravans/Wagons/L4/WagonL4_Closed.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L4/WagonL4_Texture.png"
+      },
+      "L4Open": {
+        "Model": "NPC/Caravans/Wagons/L4/WagonL4_Open.blockymodel",
+        "Texture": "NPC/Caravans/Wagons/L4/WagonL4_Texture.png"
+      }
+    },
+    "DriverBody": {
+      "L0": {
+        "Model": "NPC/Caravans/Drivers/DriverBody.blockymodel",
+        "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "04"
+      },
+      "L1": {
+        "Model": "NPC/Caravans/Drivers/DriverBody.blockymodel",
+        "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "12"
+      },
+      "L2": {
+        "Model": "NPC/Caravans/Drivers/DriverBody.blockymodel",
+        "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "10"
+      },
+      "L3": {
+        "Model": "NPC/Caravans/Drivers/DriverBody.blockymodel",
+        "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "02"
+      },
+      "L4": {
+        "Model": "NPC/Caravans/Drivers/DriverBody.blockymodel",
+        "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "05"
+      }
+    },
+    "DriverFace": {
+      "L0": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Face_Detached.blockymodel",
+        "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Tired_Eyes.png",
+        "GradientSet": "Skin",
+        "GradientId": "04"
+      },
+      "L1": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Face_Detached.blockymodel",
+        "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Face_Scar.png",
+        "GradientSet": "Skin",
+        "GradientId": "12"
+      },
+      "L2": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Face_Detached.blockymodel",
+        "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Older_Face.png",
+        "GradientSet": "Skin",
+        "GradientId": "10"
+      },
+      "L3": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Face_Detached.blockymodel",
+        "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Face_Neutral_Freckles.png",
+        "GradientSet": "Skin",
+        "GradientId": "02"
+      },
+      "L4": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Face_Detached.blockymodel",
+        "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Older_Face2.png",
+        "GradientSet": "Skin",
+        "GradientId": "05"
+      }
+    },
+    "DriverEyes": {
+      "L0": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Brown"
+      },
+      "L1": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Plain_Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "BrownDark"
+      },
+      "L2": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Blue"
+      },
+      "L3": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Almond_Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Green"
+      },
+      "L4": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Grey"
+      }
+    },
+    "DriverEyebrows": {
+      "L0": {
+        "Model": "Characters/Body_Attachments/Eyebrows/Bushy.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyebrows/Bushy_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownSemiLight"
+      },
+      "L1": {
+        "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyebrows/Thick_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L2": {
+        "Model": "Characters/Body_Attachments/Eyebrows/Bushy.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyebrows/Bushy_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L3": {
+        "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyebrows/Thin_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L4": {
+        "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyebrows/Serious_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "Grey"
+      }
+    },
+    "DriverMouth": {
+      "L0": {
+        "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Default_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "04"
+      },
+      "L1": {
+        "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Thin_Lips.png",
+        "GradientSet": "Skin",
+        "GradientId": "12"
+      },
+      "L2": {
+        "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Default_Greyscale.png",
+        "GradientSet": "Skin",
+        "GradientId": "10"
+      },
+      "L3": {
+        "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Soft_Smile.png",
+        "GradientSet": "Skin",
+        "GradientId": "02"
+      },
+      "L4": {
+        "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Smirk.png",
+        "GradientSet": "Skin",
+        "GradientId": "05"
+      }
+    },
+    "DriverEars": {
+      "L0": {
+        "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Ears/Ears1_Textures/Ears1_Greyscale_Texture.png",
+        "GradientSet": "Skin",
+        "GradientId": "04"
+      },
+      "L2": {
+        "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Ears/Ears1_Textures/Ears1_Greyscale_Texture.png",
+        "GradientSet": "Skin",
+        "GradientId": "10"
+      },
+      "L3": {
+        "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Ears/Ears1_Textures/Ears1_Greyscale_Texture.png",
+        "GradientSet": "Skin",
+        "GradientId": "02"
+      },
+      "L4": {
+        "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+        "Texture": "Characters/Body_Attachments/Ears/Ears1_Textures/Ears1_Greyscale_Texture.png",
+        "GradientSet": "Skin",
+        "GradientId": "05"
+      }
+    },
+    "DriverHair": {
+      "L0": {
+        "Model": "Characters/Haircuts/Short.blockymodel",
+        "Texture": "Characters/Haircuts/Short_Textures/BuzzCut_Texture.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownSemiLight"
+      },
+      "L2": {
+        "Model": "Characters/Haircuts/Short.blockymodel",
+        "Texture": "Characters/Haircuts/Short_Textures/BuzzCut_Texture.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L3": {
+        "Model": "Characters/Haircuts/Short.blockymodel",
+        "Texture": "Characters/Haircuts/Short_Textures/BuzzCut_Texture.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L4": {
+        "Model": "Characters/Haircuts/Sideslick.blockymodel",
+        "Texture": "Characters/Haircuts/Sideslick_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      }
+    },
+    "DriverBeard": {
+      "L0": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Beard_Full.blockymodel",
+        "Texture": "Characters/Body_Attachments/Beards/Medium_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownSemiLight"
+      },
+      "L1": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Beard_Full.blockymodel",
+        "Texture": "Characters/Body_Attachments/Beards/ShortTrimmed_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L2": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Beard_Full.blockymodel",
+        "Texture": "Characters/Body_Attachments/Beards/Medium_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L3": {
+        "Model": "NPC/Caravans/Drivers/Cosmetics/Beard_Full.blockymodel",
+        "Texture": "Characters/Body_Attachments/Beards/ShortTrimmed_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "L4": {
+        "Model": "Characters/Body_Attachments/Beards/Simple.blockymodel",
+        "Texture": "Characters/Body_Attachments/Beards/Trimmed_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "Grey"
+      }
+    },
+    "DriverOutfit": {
+      "L0": {
+        "Model": "NPC/Caravans/Drivers/L0/DriverOutfitL0.blockymodel",
+        "Texture": "NPC/Caravans/Drivers/L0/DriverOutfitL0_Texture.png"
+      },
+      "L1": {
+        "Model": "NPC/Caravans/Drivers/L1/DriverOutfitL1.blockymodel",
+        "Texture": "NPC/Caravans/Drivers/L1/DriverOutfitL1_Texture.png"
+      },
+      "L2": {
+        "Model": "NPC/Caravans/Drivers/L2/DriverOutfitL2.blockymodel",
+        "Texture": "NPC/Caravans/Drivers/L2/DriverOutfitL2_Texture.png"
+      },
+      "L3": {
+        "Model": "NPC/Caravans/Drivers/L3/DriverOutfitL3.blockymodel",
+        "Texture": "NPC/Caravans/Drivers/L3/DriverOutfitL3_Texture.png"
+      },
+      "L4": {
+        "Model": "NPC/Caravans/Drivers/L4/DriverOutfitL4.blockymodel",
+        "Texture": "NPC/Caravans/Drivers/L4/DriverOutfitL4_Texture.png"
+      }
+    },
+    "Cargo1": {
+      "L0Wood1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Crops1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Metal1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Meat1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Wood1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Crops1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Metal1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Meat1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Wood1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Crops1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Metal1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Meat1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Wood1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Crops1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Metal1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Meat1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Wood1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Crops1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Metal1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Meat1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_1.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_1_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      }
+    },
+    "Cargo2": {
+      "L0Wood1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Crops1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Metal1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Meat1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Wood1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Crops1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Metal1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Meat1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Wood1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Crops1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Metal1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Meat1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Wood1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Crops1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Metal1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Meat1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Wood1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Crops1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Metal1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Meat1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_2.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_2_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      }
+    },
+    "Cargo3": {
+      "L0Wood1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Crops1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Metal1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Meat1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Wood1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Crops1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Metal1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Meat1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Wood1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Crops1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Metal1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Meat1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Wood1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Crops1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Metal1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Meat1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Wood1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Crops1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Metal1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Meat1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_3.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_3_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      }
+    },
+    "Cargo4": {
+      "L0Wood1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Wood_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L0Crops1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Crops_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L0Metal1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Metal_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L0Meat1": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L0Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L0/Cargo_Meat_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Wood1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Wood_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L1Crops1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Crops_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L1Metal1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Metal_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L1Meat1": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L1Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L1/Cargo_Meat_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Wood1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Wood_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L2Crops1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Crops_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L2Metal1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Metal_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L2Meat1": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L2Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L2/Cargo_Meat_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Wood1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Wood_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L3Crops1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Crops_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L3Metal1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Metal_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L3Meat1": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L3Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L3/Cargo_Meat_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Wood1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Wood3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Wood_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Wood_Texture.png"
+      },
+      "L4Crops1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Crops3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Crops_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Crops_Texture.png"
+      },
+      "L4Metal1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Metal3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Metal_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Metal_Texture.png"
+      },
+      "L4Meat1": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat1T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S1_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat2T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S2_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_4.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      },
+      "L4Meat3T": {
+        "Model": "NPC/Caravans/Cargo/L4/Cargo_Meat_S3_4_Turned.blockymodel",
+        "Texture": "NPC/Caravans/Cargo/Cargo_Meat_Texture.png"
+      }
+    }
+  }
+}

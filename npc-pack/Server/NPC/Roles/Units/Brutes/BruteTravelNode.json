@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Brute",
+  "Modify": {
+    "MaxSpeed": 5.0,
+    "RunThreshold": 0.0,
+    "Appearance": "BruteT0TravelNode"
+  }
+}

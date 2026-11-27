@@ -1,0 +1,40 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Animal_Neutral",
+  "Modify": {
+    "Appearance": "HorseMount",
+    "AttitudeGroup": "PreyBig",
+    "PlayerDefaultAttitude": "Ignore",
+    "FlockArray": [],
+    "GrazingBlockSet": "CRLivestockNoBlocks",
+    "FoodBlockSet": "CRLivestockNoBlocks",
+    "AttractiveItemSet": [],
+    "AttractiveItemSetParticles": "Want_Food_Turnip",
+    "DropList": "AnimalDroplist",
+    "DropDeathItemsInstantly": true,
+    "MaxHealth": 150,
+    "MaxSpeed": 4,
+    "ViewRange": 15,
+    "ViewSector": 300,
+    "HearingRange": 9,
+    "AlertedRange": 17,
+    "AlertedActionRange": 6,
+    "AbsoluteDetectionRange": 2,
+    "DayTimePeriod": [
+      0,
+      24
+    ],
+    "DayTimeNapWeight": 0,
+    "IsTameable": false,
+    "IsMemory": false,
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.HorseMount.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Squire",
+  "Modify": {
+    "Appearance": "SquireT0TravelNode",
+    "MaxSpeed": 5.0,
+    "RunThreshold": 0.0
+  }
+}

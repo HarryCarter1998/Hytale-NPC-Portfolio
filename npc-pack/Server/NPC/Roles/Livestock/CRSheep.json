@@ -1,0 +1,56 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_CR_Livestock",
+  "Modify": {
+    "Appearance": "Sheep",
+    "AttitudeGroup": "PreyBig",
+    "FlockArray": [
+      "CRSheep"
+    ],
+    "GrazingBlockSet": "CRLivestockNoBlocks",
+    "FoodBlockSet": "CRLivestockNoBlocks",
+    "AttractiveItemSet": [
+      "Plant_Crop_Lettuce_Item"
+    ],
+    "AttractiveItemSetParticles": "Want_Food_Lettuce",
+    "DropList": "AnimalDroplist",
+    "MaxHealth": 7,
+    "MaxSpeed": 9,
+    "MaxRotationSpeed": 420,
+    "ViewRange": 18,
+    "ViewSector": 240,
+    "HearingRange": 9,
+    "Timid": true,
+    "FleeBurstSpeed": 1,
+    "FleeTiredSpeed": 0.4,
+    "FleeBurstDuration": [ "PT1M", "PT1M30S" ],
+    "FleeHoldDirectionTimeRange": [ 2, 4 ],
+    "FleeDirectionJitter": 35,
+    "FleeErraticExtraJitter": 45,
+    "PanicRadius": 22,
+    "PanicSpeed": 0.822,
+    "WanderSpeed": 0.08,
+    "FoodSeekSpeed": 0.267,
+    "AlertedApproachSpeed": 0.178,
+    "AlertedFleeSpeed": 0.222,
+    "ReturnHomeSpeed": 0.178,
+    "AlertedRange": 17,
+    "AlertedActionRange": 7,
+    "AbsoluteDetectionRange": 2,
+    "DayTimePeriod": [ 0, 24 ],
+    "DayTimeNapWeight": 0,
+    "IsTameable": false,
+    "TameRoleChange": "Tamed_Sheep",
+    "IsMemory": false,
+    "MemoriesNameOverride": "CRSheep",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Sheep.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

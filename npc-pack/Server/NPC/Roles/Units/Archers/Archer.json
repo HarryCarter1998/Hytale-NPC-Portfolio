@@ -1,0 +1,71 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateClanUnit",
+  "Modify": {
+    "HearingRange": 0.01,
+    "ViewRange": 0.01,
+    "AbsoluteDetectionRange": 0.01,
+    "AlertedRange": 256,
+    "ViewSector": 270,
+    "Weapons": [
+      "BowT0"
+    ],
+    "Attack": "SiegeArcher_Bow_Shoot",
+    "JavaRangedFire": true,
+    "CombatBackOffAfterAttack": false,
+    "AttackDistance": 15,
+    "CombatFleeIfTooCloseDistance": 4,
+    "DesiredAttackDistanceRange": [
+      5,
+      8.5
+    ],
+    "GateBatterDesiredDistanceRange": [
+      8,
+      9
+    ],
+    "CombatBehaviorDistance": 256,
+    "TargetRange": 256,
+    "BlockProbability": 0,
+    "LeashMinPlayerDistance": 18,
+    "ApplySeparation": true,
+    "DefaultPlayerAttitude": "Ignore",
+    "AttitudeGroup": "ClanRanged",
+    "DisableDamageGroups": [
+      "Player"
+    ],
+    "MaxHealth": 200,
+    "IsMemory": false,
+    "MemoriesCategory": "Clan",
+    "BreathesInWater": false,
+    "Appearance": {
+      "Compute": "Appearance"
+    },
+    "MaxSpeed": {
+      "Compute": "MaxSpeed"
+    },
+    "RunThreshold": {
+      "Compute": "RunThreshold"
+    },
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "Appearance": {
+      "Value": "ArcherT0",
+      "Description": "Model to be used"
+    },
+    "MaxSpeed": {
+      "Value": 1.0,
+      "Description": "Max NPC walk speed"
+    },
+    "RunThreshold": {
+      "Value": 0.3,
+      "Description": "Speed threshold to use run locomotion"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Archer.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

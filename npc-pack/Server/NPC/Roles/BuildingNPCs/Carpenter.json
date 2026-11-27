@@ -1,0 +1,32 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateBuildingNPC",
+  "Modify": {
+    "Appearance": "LumberyardNPC",
+    "HotbarItems": ["Tool_Hammer_Iron"],
+    "GreetAnimation": "",
+    "WorkLoopEnabled": true,
+    "WorkAnimation01": "HammerWork",
+    "WorkDuration01": [1.8, 1.8],
+    "WorkSoundEvent01": "SFX_ContestedRealms_Workshop_Hammering",
+    "WorkSoundDelay01": [0.65, 0.65],
+    "MotionWander": false,
+    "MotionWanderRadius": 10,
+    "IsMemory": false,
+    "MemoriesCategory": "Human",
+    "MemoriesNameOverride": "Carpenter",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "WorkLoopEnabled": {
+      "Value": true,
+      "Description": "Whether this building NPC should run a timed work-animation loop when no player is nearby"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Carpenter.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

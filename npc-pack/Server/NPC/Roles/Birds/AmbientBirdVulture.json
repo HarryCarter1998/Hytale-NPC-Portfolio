@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Birds_Passive",
+  "Modify": {
+    "Appearance": "Vulture",
+    "FlockArray": [
+      "AmbientBirdVulture"
+    ],
+    "DropList": "",
+    "MaxHealth": 61,
+    "WanderRadius": 30,
+    "IsMemory": false,
+    "MemoriesCategory": "Avian",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Vulture.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

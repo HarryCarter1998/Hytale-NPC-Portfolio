@@ -1,0 +1,86 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateClanUnit",
+  "Parameters": {
+    "Appearance": {
+      "Value": "MageT0",
+      "Description": "Model to be used"
+    },
+    "MaxSpeed": {
+      "Value": 1.0,
+      "Description": "Max NPC walk speed"
+    },
+    "RunThreshold": {
+      "Value": 0.3,
+      "Description": "Speed threshold to use run locomotion"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Mage.name",
+      "Description": "Translation key for NPC name display"
+    },
+    "AttitudeGroup": {
+      "Value": "Siege_Defender",
+      "Description": "Attitude group"
+    },
+    "CombatBackOffAfterAttack": {
+      "Value": false,
+      "Description": "Whether to back off after performing an attack"
+    }
+  },
+  "Modify": {
+    "MaxHealth": 176,
+    "HearingRange": 0.01,
+    "ViewSector": 360,
+    "Appearance": {
+      "Compute": "Appearance"
+    },
+    "MaxSpeed": {
+      "Compute": "MaxSpeed"
+    },
+    "RunThreshold": {
+      "Compute": "RunThreshold"
+    },
+    "Weapons": [
+      "StaffT0"
+    ],
+    "ViewRange": 20,
+    "AbsoluteDetectionRange": 3,
+    "RallyTargetGroups": [
+      "Siege_Defender"
+    ],
+    "AlertedRange": 256,
+    "AlertedTime": [
+      0,
+      0.4
+    ],
+    "ApplySeparation": true,
+    "DefaultPlayerAttitude": "Ignore",
+    "Attack": "SiegeMage_Cast_Shoot",
+    "JavaRangedFire": true,
+    "AttackDistance": 7,
+    "CombatFleeIfTooCloseDistance": 0,
+    "DesiredAttackDistanceRange": [
+      0,
+      7
+    ],
+    "CombatBehaviorDistance": 256,
+    "TargetRange": 256,
+    "BlockProbability": 0,
+    "LeashMinPlayerDistance": 4,
+    "LeashDistance": 100000,
+    "HardLeashDistance": 100000,
+    "AttitudeGroup": {
+      "Compute": "AttitudeGroup"
+    },
+    "DisableDamageGroups": [
+      "Player"
+    ],
+    "IsMemory": false,
+    "MemoriesCategory": "Clan",
+    "BreathesInWater": false,
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    },
+    "CombatBackOffAfterAttack": false
+  }
+}

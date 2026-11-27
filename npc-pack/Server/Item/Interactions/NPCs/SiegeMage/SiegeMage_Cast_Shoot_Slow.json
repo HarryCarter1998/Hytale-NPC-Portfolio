@@ -1,0 +1,17 @@
+{
+  "Type": "Simple",
+  "RunTime": 3.3,
+  "Effects": {
+    "ItemPlayerAnimationsId": "CR_Siege_Staff",
+    "ItemAnimationId": "CastSummon_Slow"
+  },
+  "Next": {
+    "Type": "CRLaunchPiercingProjectile",
+    "RunTime": 1.65,
+    "ProjectileId": "SiegeMage_Bolt",
+    "ProjectileKind": "MageBolt",
+    "Tags": {
+      "AimingReference": []
+    }
+  }
+}

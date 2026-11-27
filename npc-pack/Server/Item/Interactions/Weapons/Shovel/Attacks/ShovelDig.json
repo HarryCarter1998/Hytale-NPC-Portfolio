@@ -1,0 +1,37 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemAnimationId": "SwingDown",
+    "WorldSoundEventId": "SFX_Battleaxe_T2_Swing",
+    "LocalSoundEventId": "SFX_Battleaxe_T2_Swing_Down_Local"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.4,
+  "Next": {
+    "Type": "Selector",
+    "RunTime": 0.1,
+    "Selector": {
+      "Id": "Stab",
+      "StartDistance": 1,
+      "EndDistance": 2
+    },
+    "HitBlock": {
+      "Interactions": [
+        {
+          "Type": "Replace",
+          "Var": "Downstrike_Hit_Block",
+          "DefaultOk": true,
+          "DefaultValue": {
+            "Interactions": [
+              "Block_Break_Adventure"
+            ]
+          }
+        }
+      ]
+    },
+    "Next": {
+      "Type": "Simple",
+      "RunTime": 0.5
+    }
+  }
+}

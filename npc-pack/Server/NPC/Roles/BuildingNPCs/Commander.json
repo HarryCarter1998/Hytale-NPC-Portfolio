@@ -1,0 +1,36 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateBuildingNPC",
+  "Modify": {
+    "Appearance": "Commander",
+    "HotbarItems": ["SwordT1"],
+    "GreetAnimation": "",
+    "WorkLoopEnabled": true,
+    "WorkAnimation01": "SwordCombatLoop_01_Swing_Down",
+    "WorkDuration01": [2.0, 2.0],
+    "WorkAnimation02": "SwordCombatLoop_02_SwingRight",
+    "WorkDuration02": [2.0, 2.0],
+    "WorkAnimation03": "SwordCombatLoop_03_Stab",
+    "WorkDuration03": [2.0, 2.0],
+    "WorkAnimation04": "SwordCombatLoop_04_SwingLeft",
+    "WorkDuration04": [2.0, 2.0],
+    "MotionWander": false,
+    "MotionWanderRadius": 10,
+    "IsMemory": false,
+    "MemoriesCategory": "Kweebec",
+    "MemoriesNameOverride": "Commander",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "WorkLoopEnabled": {
+      "Value": true,
+      "Description": "Whether this building NPC should run a timed work-animation loop when no player is nearby"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Commander.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

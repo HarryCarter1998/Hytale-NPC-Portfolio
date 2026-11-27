@@ -1,0 +1,63 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateClanUnit",
+  "Parameters": {
+    "Appearance": {
+      "Value": "SquireT0",
+      "Description": "Model to be used"
+    },
+    "MaxSpeed": {
+      "Value": 1,
+      "Description": "Max NPC walk speed"
+    },
+    "RunThreshold": {
+      "Value": 0.3,
+      "Description": "Speed threshold to use run locomotion"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Squire.name",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "Modify": {
+    "MaxHealth": 27.5,
+    "ViewSector": 270,
+    "Appearance": {
+      "Compute": "Appearance"
+    },
+    "MaxSpeed": {
+      "Compute": "MaxSpeed"
+    },
+    "RunThreshold": {
+      "Compute": "RunThreshold"
+    },
+    "Weapons": [],
+    "OffHand": [],
+    "HearingRange": 0.01,
+    "ViewRange": 0.01,
+    "AbsoluteDetectionRange": 0.01,
+    "AlertedRange": 0.01,
+    "ApplySeparation": true,
+    "DefaultPlayerAttitude": "Ignore",
+    "AttackDistance": 2.5,
+    "TargetRange": 3,
+    "BlockProbability": 0,
+    "DesiredAttackDistanceRange": [
+      1.5,
+      1.5
+    ],
+    "CombatBackOffAfterAttack": false,
+    "CombatRelativeTurnSpeed": 1.5,
+    "LeashDistance": 15,
+    "HardLeashDistance": 22,
+    "AttitudeGroup": "ClanMelee",
+    "DisableDamageGroups": [
+      "Player"
+    ],
+    "IsMemory": false,
+    "MemoriesCategory": "Clan",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  }
+}

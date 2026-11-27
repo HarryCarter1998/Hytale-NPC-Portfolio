@@ -1,0 +1,28 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateBuildingNPC",
+  "Modify": {
+    "Appearance": "WatchtowerNPC",
+    "GreetAnimation": "",
+    "WorkLoopEnabled": false,
+    "MotionWander": false,
+    "MotionStatic": true,
+    "MotionWanderRadius": 10,
+    "IsMemory": false,
+    "MemoriesCategory": "Human",
+    "MemoriesNameOverride": "Scout",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "WorkLoopEnabled": {
+      "Value": false,
+      "Description": "Whether this building NPC should run a timed work-animation loop when no player is nearby"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Scout.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

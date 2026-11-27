@@ -1,0 +1,10 @@
+{
+  "Type": "Chaining",
+  "$Comment": "The player sword's left/right/down combo, run in-chain for NPCs",
+  "ChainingAllowance": 2,
+  "Next": [
+    "NpcGatherer_Sword_Swing_Left",
+    "NpcGatherer_Sword_Swing_Right",
+    "NpcGatherer_Sword_Swing_Down"
+  ]
+}

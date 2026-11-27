@@ -1,0 +1,91 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "CR_Brute_Axe",
+    "ItemAnimationId": "Spin_Fast"
+  },
+  "$Comment": "Golem_Crystal_Spin slowed for brutes: every phase RunTime scaled to match CR_Brute_Axe Spin_Fast Speed.",
+  "RunTime": 1.936,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "$Comment": "Length of Combat",
+            "RunTime": 0.675,
+            "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToLeft",
+              "TestLineOfSight": true,
+              "ExtendTop": 0,
+              "ExtendBottom": 2,
+              "StartDistance": 0.5,
+              "EndDistance": 3.25,
+              "Length": 360,
+              "RollOffset": 0,
+              "YawStartOffset": -90
+            },
+            "Next": {
+              "Type": "Selector",
+              "$Comment": "Length of Combat",
+              "RunTime": 0.675,
+              "Selector": {
+                "Id": "Horizontal",
+                "Direction": "ToLeft",
+                "TestLineOfSight": true,
+                "ExtendTop": 0,
+                "ExtendBottom": 2,
+                "StartDistance": 0.5,
+                "EndDistance": 3.25,
+                "Length": 360,
+                "RollOffset": 0,
+                "YawStartOffset": -90
+              },
+              "HitEntity": {
+                "Interactions": [
+                  {
+                    "Type": "Replace",
+                    "DefaultValue": {
+                      "Interactions": [
+                        "Golem_Crystal_Spin_Damage"
+                      ]
+                    },
+                    "Var": "Spin_Damage"
+                  }
+                ]
+              }
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Golem_Crystal_Spin_Damage"
+                    ]
+                  },
+                  "Var": "Spin_Damage"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "$Comment": "Length of Effect",
+            "RunTime": 1.666,
+            "Effects": {
+              "WorldSoundEventId": "SFX_Battleaxe_T2_Swing"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

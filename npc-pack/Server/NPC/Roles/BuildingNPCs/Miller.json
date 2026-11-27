@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateSeatedNPC",
+  "Modify": {
+    "Appearance": "Miller",
+    "GreetAnimation": "Sit",
+    "IdleAnimation": "Sit",
+    "MotionWander": false,
+    "MotionStatic": true,
+    "MotionWanderRadius": 10,
+    "IsMemory": false,
+    "MemoriesCategory": "Kweebec",
+    "MemoriesNameOverride": "Miller",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Miller.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Swimming_Passive",
+  "Modify": {
+    "Appearance": "Tang_Chevron",
+    "FlockArray": [
+      "AmbientFishTang_Chevron"
+    ],
+    "DropList": "",
+    "MaxHealth": 20,
+    "IsMemory": false,
+    "MemoriesCategory": "Freshwater",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Tang_Chevron.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

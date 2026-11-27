@@ -1,0 +1,106 @@
+{
+  "Type": "Variant",
+  "Reference": "TemplateClanUnit",
+  "Parameters": {
+    "Appearance": {
+      "Value": "WarriorT0",
+      "Description": "Model to be used"
+    },
+    "MaxSpeed": {
+      "Value": 1,
+      "Description": "Max NPC walk speed"
+    },
+    "RunThreshold": {
+      "Value": 0.3,
+      "Description": "Speed threshold to use run locomotion"
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Warrior.name",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "Modify": {
+    "MaxHealth": 300,
+    "ViewSector": 360,
+    "Appearance": {
+      "Compute": "Appearance"
+    },
+    "MaxSpeed": {
+      "Compute": "MaxSpeed"
+    },
+    "RunThreshold": {
+      "Compute": "RunThreshold"
+    },
+    "Weapons": [
+      "SwordT0"
+    ],
+    "OffHand": [],
+    "ViewRange": 0.01,
+    "AbsoluteDetectionRange": 0.01,
+    "AlertedRange": 256,
+    "AlertedTime": [
+      0,
+      0
+    ],
+    "ApplySeparation": true,
+    "DefaultPlayerAttitude": "Ignore",
+    "Attack": "Root_CR_Warrior_Attack",
+    "AttackDistance": 3,
+    "TargetRange": 256,
+    "BlockProbability": 0,
+    "DesiredAttackDistanceRange": [
+      2,
+      2
+    ],
+    "CombatStrafeWeight": 0,
+    "CombatAlwaysMovingWeight": 10,
+    "CombatAttackPostDelay": [
+      1.316,
+      1.609
+    ],
+    "CombatBackOffAfterAttack": false,
+    "CombatRelativeTurnSpeed": 1.5,
+    "LeashDistance": 100000,
+    "HardLeashDistance": 100000,
+    "AttitudeGroup": "Siege_Attacker",
+    "DisableDamageGroups": [
+      "Player"
+    ],
+    "IsMemory": false,
+    "MemoriesCategory": "Clan",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    },
+    "_InteractionVars": {
+      "Melee_Damage": {
+        "Interactions": [
+          {
+            "Parent": "NPC_Attack_Melee_Damage",
+            "DamageCalculator": {
+              "BaseDamage": {
+                "Physical": 5
+              }
+            },
+            "DamageEffects": {
+              "Knockback": {
+                "Force": 1,
+                "VelocityY": 3,
+                "VelocityType": "Set",
+                "Type": "Radial",
+                "SourceOffsetZ": 1.0
+              },
+              "WorldSoundEventId": "SFX_ContestedRealms_Warrior_Hit",
+              "LocalSoundEventId": "SFX_ContestedRealms_Warrior_Hit",
+              "WorldParticles": [
+                {
+                  "SystemId": "Impact_Sword_Basic"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "HearingRange": 0.01
+  }
+}

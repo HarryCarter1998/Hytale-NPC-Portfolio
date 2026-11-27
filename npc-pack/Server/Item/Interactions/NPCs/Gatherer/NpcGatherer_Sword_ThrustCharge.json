@@ -1,0 +1,29 @@
+{
+  "Type": "CRNpcCharging",
+  "$Comment": "Player thrust wind-up (Weapon_Sword_Primary_Thrust): hold for the charge pose, release into the hit",
+  "DisplayProgress": false,
+  "HorizontalSpeedMultiplier": 0.8,
+  "Effects": {
+    "ItemAnimationId": "StabDashCharging",
+    "Particles": [
+      {
+        "PositionOffset": {
+          "X": 0.6,
+          "Y": 0,
+          "Z": 0
+        },
+        "RotationOffset": {
+          "Pitch": 0,
+          "Roll": 90,
+          "Yaw": 0
+        },
+        "TargetNodeName": "Handle",
+        "SystemId": "Sword_Charging"
+      }
+    ]
+  },
+  "Next": {
+    "0": "NpcGatherer_Sword_Combo",
+    "0.65": "NpcGatherer_Sword_ThrustHit"
+  }
+}

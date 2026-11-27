@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.BattleaxeT0.name"
+  },
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Model": "NPC/Units/Brute/Weapons/BattleaxeT0.blockymodel",
+  "Texture": "NPC/Units/Brute/Weapons/BattleaxeT0_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Weapon_Battleaxe_Crude.png",
+  "PlayerAnimationsId": "CR_Brute_Axe",
+  "Reticle": "DefaultMelee",
+  "Quality": "Weapons",
+  "ItemLevel": 15,
+  "Categories": [
+    "SS.Weapons"
+  ],
+  "SubCategory": "Battleaxes",
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      45,
+      90,
+      0
+    ],
+    "Translation": [
+      -30,
+      -30
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Weapon"
+    ],
+    "Family": [
+      "Battleaxe"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Weapon_Blunt_Large"
+}

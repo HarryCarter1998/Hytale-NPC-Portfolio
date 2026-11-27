@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Caravan",
+  "Modify": {
+    "Appearance": "CaravanL0TravelField",
+    "MaxSpeed": 1.0,
+    "RunThreshold": 1.0
+  }
+}

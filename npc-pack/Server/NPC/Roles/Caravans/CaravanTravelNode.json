@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Caravan",
+  "Modify": {
+    "Appearance": "CaravanL0TravelNode",
+    "MaxSpeed": 5.0,
+    "RunThreshold": 0.0
+  }
+}

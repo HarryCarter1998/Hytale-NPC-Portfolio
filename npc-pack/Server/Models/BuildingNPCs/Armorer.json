@@ -1,0 +1,445 @@
+{
+  "Model": "Characters/Player.blockymodel",
+  "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+  "EyeHeight": 1.6,
+  "CrouchOffset": -0.4,
+  "SittingOffset": -0.6,
+  "SleepingOffset": -1,
+  "HitBox": {
+    "Max": {
+      "X": 0.325,
+      "Y": 1.85,
+      "Z": 0.325
+    },
+    "Min": {
+      "X": -0.325,
+      "Y": 0,
+      "Z": -0.325
+    }
+  },
+  "MinScale": 1,
+  "MaxScale": 1,
+  "PhysicsValues": {
+    "Mass": 68
+  },
+  "DetailBoxes": {
+    "Head": [
+      {
+        "Offset": {
+          "X": 0,
+          "Y": 1.6,
+          "Z": 0
+        },
+        "Box": {
+          "Max": {
+            "X": 0.25,
+            "Y": 0.25,
+            "Z": 0.25
+          },
+          "Min": {
+            "X": -0.25,
+            "Y": -0.25,
+            "Z": -0.25
+          }
+        }
+      }
+    ],
+    "Body": [
+      {
+        "Offset": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Box": {
+          "Max": {
+            "X": 0.3,
+            "Y": 1.35,
+            "Z": 0.3
+          },
+          "Min": {
+            "X": -0.3,
+            "Y": 0,
+            "Z": -0.3
+          }
+        }
+      }
+    ]
+  },
+  "AnimationSets": {
+    "HammerWork": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Items/Main_Handed/Pickaxe/Attacks/Mine/Mine.blockyanim",
+          "Looping": false,
+          "Speed": 0.14,
+          "BlendingDuration": 0.45
+        }
+      ],
+      "NextAnimationDelay": {
+        "Max": 5.2,
+        "Min": 4.2
+      }
+    },
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Walk.blockyanim",
+          "Speed": 1.0,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Walk_Backward.blockyanim",
+          "Speed": 1.0,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Run.blockyanim",
+          "Speed": 0.9,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "RunBackward": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Run_Backward.blockyanim",
+          "Speed": 0.9,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Sleep": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Flavor/Sleep.blockyanim"
+        }
+      ]
+    },
+    "Sleep2": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Flavor/Sleep2.blockyanim"
+        }
+      ]
+    },
+    "Sit": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Flavor/Sit.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "Sit2": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Flavor/Sit2.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "SitGround": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Flavor/Sit_Ground.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "IdlePassive": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Flavor/Look_Around.blockyanim",
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Look_Around2.blockyanim",
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Look_Down.blockyanim",
+          "Weight": 1,
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Look_Up.blockyanim",
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Look_Left.blockyanim",
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Look_Right.blockyanim",
+          "BlendingDuration": 0.4
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Blink.blockyanim"
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Blink_Double.blockyanim"
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye_Blink.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye2.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye2_Blink.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye3.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye3_Blink.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye3_Blink2.blockyanim",
+          "Weight": 2
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye_Look_Left.blockyanim"
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye_Look_Right.blockyanim"
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye_Look_Left_Blink.blockyanim"
+        },
+        {
+          "Animation": "Characters/Animations/Flavor/Eye_Look_Right_Blink.blockyanim"
+        }
+      ],
+      "NextAnimationDelay": {
+        "Max": 1,
+        "Min": 0
+      }
+    }
+  },
+  "DefaultAttachments": [
+    {
+      "Model": "Characters/Body_Attachments/Faces/Player_Face_Detached.blockymodel",
+      "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/MakeUp_Face10.png",
+      "GradientSet": "Skin",
+      "GradientId": "02"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Ears/Ears1_Textures/Ears1_Greyscale_Texture.png",
+      "GradientSet": "Skin",
+      "GradientId": "02"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Makeup_Greyscale.png",
+      "GradientSet": "Skin",
+      "GradientId": "02"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyebrows/Thin_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "Brown"
+    },
+    {
+      "Model": "Cosmetics/Pants/Pants_Straight.blockymodel",
+      "Texture": "Cosmetics/Pants/Pants_Straight_Textures/Bannerlord_Pants.png",
+      "GradientSet": "Fantasy_Cotton",
+      "GradientId": "Brown"
+    },
+    {
+      "Model": "Cosmetics/Gloves/BasicGloves.blockymodel",
+      "Texture": "Cosmetics/Gloves/BasicGloves_Greyscale.png",
+      "GradientSet": "Fantasy_Cotton",
+      "GradientId": "Brown"
+    },
+    {
+      "Model": "Cosmetics/Shoes/Boots_Leather.blockymodel",
+      "Texture": "Cosmetics/Shoes/Boots_Leather_Textures/Bannerlord_Greyscale.png",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Brown"
+    }
+  ],
+  "GradientSet": "Skin",
+  "GradientId": "01",
+  "Camera": {
+    "PositionOffset": {
+      "X": -0.35,
+      "Z": 5,
+      "Y": 0.4
+    }
+  },
+  "RandomAttachmentSets": {
+    "Eyes": {
+      "1": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Grey"
+      },
+      "2": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Blue"
+      },
+      "3": {
+        "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+        "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale.png",
+        "GradientSet": "Eyes_Gradient",
+        "GradientId": "Brown"
+      }
+    },
+    "Hair": {
+      "curly blond": {
+        "Model": "Characters/Haircuts/Curly.blockymodel",
+        "Texture": "Characters/Haircuts/Curly_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BlondCaramel"
+      },
+      "curly brown": {
+        "Model": "Characters/Haircuts/Curly.blockymodel",
+        "Texture": "Characters/Haircuts/Curly_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "Brown"
+      },
+      "braiddouble black": {
+        "Texture": "Characters/Haircuts/BraidDouble_Greyscale.png",
+        "Model": "Characters/Haircuts/BraidDouble.blockymodel",
+        "GradientSet": "Hair",
+        "GradientId": "Black"
+      },
+      "braiddouble brown": {
+        "Model": "Characters/Haircuts/BraidDouble.blockymodel",
+        "Texture": "Characters/Haircuts/BraidDouble_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "Brown"
+      },
+      "long lavender": {
+        "Model": "Characters/Haircuts/Long.blockymodel",
+        "Texture": "Characters/Haircuts/Long_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "PinkBerry"
+      },
+      "pigtails brown": {
+        "Model": "Characters/Haircuts/Pigtails.blockymodel",
+        "Texture": "Characters/Haircuts/Pigtails_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BrownDark"
+      },
+      "ponybun black": {
+        "Model": "Characters/Haircuts/PonyBuns.blockymodel",
+        "Texture": "Characters/Haircuts/PonyBuns_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "Black"
+      },
+      "ponytail blond": {
+        "Model": "Characters/Haircuts/PonyTail.blockymodel",
+        "Texture": "Characters/Haircuts/PonyTail_Greyscale.png",
+        "GradientSet": "Hair",
+        "GradientId": "BlondSand"
+      }
+    },
+    "Chainmail": {
+      "1": {
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Bannerlord_Undertop_Iron.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Red"
+      },
+      "2": {
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Bannerlord_Undertop_Iron_Fresh.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Red"
+      },
+      "3": {
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Bannerlord_Undertop_Copper.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Red"
+      },
+      "4": {
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Bannerlord_Undertop_Blued.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Red"
+      }
+    },
+    "Tunic": {
+      "1": {
+        "Model": "Cosmetics/Overtops/Bannerlord_Overtop.blockymodel",
+        "Texture": "Cosmetics/Overtops/Bannerlord_Overtop_Texture.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Green"
+      },
+      "2": {
+        "Model": "Cosmetics/Overtops/Bannerlord_Overtop.blockymodel",
+        "Texture": "Cosmetics/Overtops/Bannerlord_Overtop_Texture.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Blue"
+      },
+      "3": {
+        "Model": "Cosmetics/Overtops/Bannerlord_Overtop.blockymodel",
+        "Texture": "Cosmetics/Overtops/Bannerlord_Overtop_Texture.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Orange"
+      },
+      "4": {
+        "Model": "Cosmetics/Overtops/Bannerlord_Overtop.blockymodel",
+        "Texture": "Cosmetics/Overtops/Bannerlord_Overtop_Texture.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Red"
+      },
+      "5": {
+        "Model": "Cosmetics/Overtops/Bannerlord_Overtop.blockymodel",
+        "Texture": "Cosmetics/Overtops/Bannerlord_Overtop_Texture.png",
+        "GradientSet": "Fantasy_Cotton_Dark",
+        "GradientId": "Yellow"
+      }
+    }
+  }
+}

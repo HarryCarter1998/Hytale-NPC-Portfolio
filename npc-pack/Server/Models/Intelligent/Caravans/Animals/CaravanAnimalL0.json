@@ -1,0 +1,87 @@
+{
+  "HitBox": {
+    "Max": {
+      "X": 0.3,
+      "Y": 1.2,
+      "Z": 0.3
+    },
+    "Min": {
+      "X": -0.3,
+      "Y": 0,
+      "Z": -0.3
+    }
+  },
+  "Model": "NPC/Caravans/Animals/L0_Ox/Ox.blockymodel",
+  "Texture": "NPC/Caravans/Animals/L0_Ox/Ox_Texture.png",
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/Idle.blockyanim"
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/Walk.blockyanim",
+          "SoundEventId": "SFX_Bison_Walk",
+          "Speed": 1
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/WalkBackward.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/Run.blockyanim",
+          "SoundEventId": "SFX_Bison_Run",
+          "Speed": 1
+        }
+      ]
+    },
+    "Fall": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/Fall.blockyanim",
+          "BlendingDuration": 0.4,
+          "Looping": true
+        }
+      ]
+    },
+    "Spawn": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/Fall.blockyanim",
+          "BlendingDuration": 0,
+          "Looping": false,
+          "SoundEventId": "SFX_Cow_Idle"
+        }
+      ]
+    },
+    "Laydown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/Laydown.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "FlagWave": {
+      "Animations": [
+        {
+          "Animation": "NPC/Caravans/Animals/L0_Ox/FlagWave.blockyanim",
+          "Looping": true,
+          "Speed": 1
+        }
+      ]
+    }
+  }
+}

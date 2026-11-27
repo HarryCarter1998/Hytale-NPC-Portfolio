@@ -1,0 +1,9 @@
+{
+  "Type": "Variant",
+  "Reference": "Mage",
+  "Modify": {
+    "Appearance": "MageT0TravelNode",
+    "MaxSpeed": 5.0,
+    "RunThreshold": 0.0
+  }
+}

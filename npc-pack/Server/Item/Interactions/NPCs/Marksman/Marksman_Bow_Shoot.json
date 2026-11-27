@@ -1,0 +1,8 @@
+{
+  "Type": "Simple",
+  "RunTime": 1,
+  "Effects": {
+    "ItemPlayerAnimationsId": "Bow",
+    "ItemAnimationId": "Shoot"
+  }
+}

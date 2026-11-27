@@ -1,0 +1,6 @@
+{
+  "IncludeRoles": [
+    "*Archer*",
+    "*Mage*"
+  ]
+}
