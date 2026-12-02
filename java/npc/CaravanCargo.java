@@ -20,9 +20,6 @@ import config.ItemIds;
 
 public final class CaravanCargo implements Component<EntityStore> {
     public static final int BASE_CAPACITY = 400;
-    /** @deprecated Use {@link #getMaxCapacity()} per caravan. */
-    @Deprecated
-    public static final int CAPACITY = BASE_CAPACITY;
 
     @Nonnull
     public static final BuilderCodec<CaravanCargo> CODEC;

@@ -5,7 +5,7 @@ that found settlements, raise armies, run caravans and besiege each other's town
 only the NPC side: the raw role files, models and animations, the Java components the roles call,
 and renders of every unit across its upgrade tiers.
 
-> **Showcase video:** _link goes here_ · **Contact:** Harry Carter, harrycarteruk@gmail.com
+> **Showcase video:** _link goes here_ · **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn`
 
 | Folder | What it is |
 |---|---|
@@ -14,8 +14,11 @@ and renders of every unit across its upgrade tiers.
 | [`npc-pack/Server/Models`](npc-pack/Server/Models) | Model assets: animation sets, attachments, hitboxes, one per unit tier and travel phase |
 | [`npc-pack/Common/NPC`](npc-pack/Common/NPC) | `.blockymodel` / `.blockyanim` / textures (open in Blockbench) |
 | [`java/npc`](java/npc) | The custom sensors, body motions and motion controllers the roles use, plus the unit code around them |
+| [`java/pathfinding`](java/pathfinding) | Shared dynamic voxel walking map (`NavGrid`), A* route search (`NavSearch`), road/bridge planners and gate path filters |
 | [`media`](media) | Stills and GIFs rendered from these exact files |
 | [`docs/combat-behaviour.md`](docs/combat-behaviour.md) | The behaviour spec the units are built and tested against |
+| [`docs/npc-clan-ai.md`](docs/npc-clan-ai.md) | Utility-based strategic clan AI (`NpcClanDirector`) design and decision loop |
+| [`docs/performance-audit-results.md`](docs/performance-audit-results.md) | Server profiling, JFR allocation runs and geometry-cache benchmarks |
 | [`npc-pack/MANIFEST.md`](npc-pack/MANIFEST.md) | Every role, what it inherits, and which Java-backed types it needs |
 
 ## How the work splits between JSON and Java
@@ -125,7 +128,7 @@ resource, so you can see how full a wagon is. (Wagon and cargo meshes are left o
 
 ```bash
 # copy the NPC files out of the mod (read-only)
-python3 tools/export_npc_files.py --mod ~/Documents/Contested\ Realms
+python3 tools/export_npc_files.py --mod ~/Documents/contested-realms
 # re-render stills and GIFs (needs the mod's .venv and the vanilla asset reference)
-~/Documents/Contested\ Realms/.venv/bin/python tools/render_showcase.py --mod ~/Documents/Contested\ Realms --out media
+~/Documents/contested-realms/.venv/bin/python tools/render_showcase.py --mod ~/Documents/contested-realms --out media
 ```

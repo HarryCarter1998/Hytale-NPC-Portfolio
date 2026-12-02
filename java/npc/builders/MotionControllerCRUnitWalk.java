@@ -204,6 +204,7 @@ public final class MotionControllerCRUnitWalk extends MotionControllerWalk {
                                  @Nonnull Vector3d translation,
                                  @Nonnull ComponentAccessor<EntityStore> componentAccessor) {
         collisionResult.setBlockCollisionFilter(LAMPS_PASSABLE);
+        tmpResults.setBlockCollisionFilter(LAMPS_PASSABLE);
         return super.executeMove(ref, role, dt, translation, componentAccessor);
     }
 

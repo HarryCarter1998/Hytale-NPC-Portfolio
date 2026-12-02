@@ -37,6 +37,8 @@ public final class CRPiercingProjectile implements Component<EntityStore> {
     @Nonnull
     private String hitEntityIds = "";
     private boolean structureImpactApplied;
+    @Nullable
+    private transient Set<UUID> hitIdCache;
     public boolean isStructureImpactApplied() { return structureImpactApplied; }
     public void markStructureImpactApplied() { structureImpactApplied=true; }
 
@@ -100,20 +102,27 @@ public final class CRPiercingProjectile implements Component<EntityStore> {
         } else {
             hitEntityIds = hitEntityIds + ";" + uuid;
         }
+        if (hitIdCache != null) {
+            hitIdCache.add(uuid);
+        }
     }
 
     @Nonnull
     private Set<UUID> hitIds() {
-        Set<UUID> out = new HashSet<>();
-        if (hitEntityIds == null || hitEntityIds.isBlank()) {
-            return out;
+        if (hitIdCache != null) {
+            return hitIdCache;
         }
+        if (hitEntityIds == null || hitEntityIds.isBlank()) {
+            return Set.of();
+        }
+        Set<UUID> out = new HashSet<>();
         for (String part : hitEntityIds.split(";")) {
             UUID uuid = uuidFromString(part);
             if (uuid != null) {
                 out.add(uuid);
             }
         }
+        hitIdCache = out;
         return out;
     }
 
@@ -155,7 +164,10 @@ public final class CRPiercingProjectile implements Component<EntityStore> {
                         CRPiercingProjectile::getPreviousPosition)
                 .add()
                 .append(new KeyedCodec<>("HitEntityIds", Codec.STRING),
-                        (CRPiercingProjectile c, String v) -> c.hitEntityIds = v,
+                        (CRPiercingProjectile c, String v) -> {
+                            c.hitEntityIds = v;
+                            c.hitIdCache = null;
+                        },
                         c -> c.hitEntityIds)
                 .add()
                 .append(new KeyedCodec<>("StructureImpactApplied",Codec.BOOLEAN),

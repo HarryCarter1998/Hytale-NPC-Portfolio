@@ -35,10 +35,15 @@ COPY = [
     (f"{RES}/Common/NPC/ArmorStand", "npc-pack/Common/NPC/ArmorStand"),
     (f"{RES}/Common/NPC/Caravans/Animals", "npc-pack/Common/NPC/Caravans/Animals"),
     (f"{RES}/Common/NPC/Caravans/Drivers", "npc-pack/Common/NPC/Caravans/Drivers"),
-    # the Java side: custom sensors, body motions and motion controllers the roles call
+    # the Java side: custom sensors, body motions, motion controllers and dynamic voxel pathfinding
     ("src/main/java/npc", "java/npc"),
+    ("src/main/java/util/pathfinding", "java/pathfinding"),
 ]
-DOCS = [("docs/combat-behaviour.md", "docs/combat-behaviour.md")]
+DOCS = [
+    ("docs/combat-behaviour.md", "docs/combat-behaviour.md"),
+    ("docs/npc-clan-ai.md", "docs/npc-clan-ai.md"),
+    ("docs/performance-audit-results.md", "docs/performance-audit-results.md"),
+]
 SKIP_SUFFIXES = {".bak", ".orig", ".tmp"}
 # Subpaths (relative to destination root) to exclude from the portfolio export.
 SKIP_DEST_PREFIXES = (

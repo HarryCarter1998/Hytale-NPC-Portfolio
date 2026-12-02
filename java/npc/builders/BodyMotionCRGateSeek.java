@@ -134,7 +134,8 @@ public final class BodyMotionCRGateSeek extends BodyMotionFind {
         UnitTravelOrder order = componentAccessor.getComponent(ref, UnitTravelOrder.getComponentType());
         double spot = order == null ? 0.0 : order.getAction() == UnitTravelOrder.Action.SIEGE_SEEK
                 ? ON_SPOT : Math.min(ON_SPOT, order.getArrivalRadius());
-        return Math.hypot(target.x - position.x, target.z - position.z) < spot;
+        return Math.abs(target.y - position.y) <= util.combat.ElevateAwarePathing.VERTICAL_TOLERANCE
+                && Math.hypot(target.x - position.x, target.z - position.z) < spot;
     }
 
     @Override

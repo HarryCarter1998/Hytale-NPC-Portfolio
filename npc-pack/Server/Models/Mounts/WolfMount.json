@@ -1,6 +1,6 @@
 {
   "Model": "NPC/Caravans/Animals/L3_CoachHorse/CoachHorse_Mount.blockymodel",
-  "Texture": "NPC/Caravans/Animals/L3_CoachHorse/CoachHorse_Texture.png",
+  "Texture": "NPC/Caravans/Animals/L3_CoachHorse/CoachHorse_Mount_Texture.png",
   "EyeHeight": 1.9,
   "MinScale": 1,
   "MaxScale": 1,

@@ -282,15 +282,19 @@ settlement engages enemy units that enter the footprint (guard leash applies
 once it has chased a target), and both clans stay hostile for a few seconds
 after the last contact so the intruders can strike back.
 
-**Wall guards are the clan's own units.** A Unit Selector move onto a finished
-wall or tower deck turns guard stance on at that spot; a move anywhere else turns
-it off. The post's room is 4.5 blocks across (`HoldPostLeash`) and 1.5 up or
-down (`ClanUnit.HOLD_VERTICAL_LEASH`): a guard steps along the deck for a firing
-line but never takes the stair down. While a deck is rebuilt (tier-up, embrasure,
-ring change) wall guards walk down and climb back to their posts afterwards. NPC
-clans post idle home archers and mages on their stands the same way. Paid post
-guards from older saves become ordinary units (guarding if they stood on their
-post). Battlement slit guards are a separate, respawning defence.
+**Wall guards are the clan's own units.** Players post idle clan units onto finished
+walls, towers, gatehouses and bastions in Build Mode (`O` → **Post guards**) up to a
+per-settlement cap (`FortificationGuardCapStoneWall` / `FortificationGuardCapGrandWall`).
+Walk-in slit chambers (bastion galleries and gatehouse inward-facing flank chambers) accept
+ranged units only and hold them at the firing slit without peeking. On elevated decks the
+post's room is 4.5 blocks across (`HoldPostLeash`) and 1.5 up or down
+(`ClanUnit.HOLD_VERTICAL_LEASH`): a guard steps along the deck for a firing line but never
+takes the stair down. While a deck is rebuilt (tier-up, embrasure, ring change) wall guards
+walk down and climb back to their posts afterwards. NPC clans post idle home archers and
+mages on their stands the same way, respecting the same settlement cap. Paid post guards
+from older saves become ordinary units (guarding if they stood on their post), and legacy
+auto-respawning bastion garrison guards are removed. Battlement slit guards remain a separate
+legacy defence on standalone battlements.
 
 **NPC clan stances are prepared before battle.** Idle archers and mages on
 elevated settlement perimeter posts enable the same guard stance players use;

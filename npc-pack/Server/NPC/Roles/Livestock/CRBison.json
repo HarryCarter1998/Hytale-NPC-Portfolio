@@ -58,7 +58,7 @@
   },
   "Parameters": {
     "NameTranslationKey": {
-      "Value": "server.npcRoles.Cow.name",
+      "Value": "server.npcRoles.Bison.name",
       "Description": "Translation key for NPC name display"
     }
   }

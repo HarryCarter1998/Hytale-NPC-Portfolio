@@ -14,7 +14,7 @@
     ],
     "AttractiveItemSetParticles": "Want_Food_Turnip",
     "DropList": "AnimalDroplist",
-    "MaxHealth": 14,
+    "MaxHealth": 7,
     "MaxSpeed": 7.8,
     "MaxRotationSpeed": 480,
     "ViewRange": 18,

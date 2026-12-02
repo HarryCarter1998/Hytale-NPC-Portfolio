@@ -14,7 +14,7 @@
     ],
     "AttractiveItemSetParticles": "Want_Food_Lettuce",
     "DropList": "AnimalDroplist",
-    "MaxHealth": 14,
+    "MaxHealth": 7,
     "MaxSpeed": 8.4,
     "MaxRotationSpeed": 200,
     "ViewRange": 20,
@@ -58,7 +58,7 @@
   },
   "Parameters": {
     "NameTranslationKey": {
-      "Value": "server.npcRoles.Cow.name",
+      "Value": "server.npcRoles.Mosshorn.name",
       "Description": "Translation key for NPC name display"
     }
   }
