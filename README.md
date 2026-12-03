@@ -9,7 +9,7 @@ and renders of every unit across its upgrade tiers.
 
 Contested Realms is made by a team of two: I build the NPCs, gameplay systems, AI and tooling, and
 Kye Towerzey leads world design (realm terrain and biomes). Earlier NPC work of mine: lane-creep and
-tower AI for a Minecraft MOBA plugin in 2021 ([repo](https://github.com/HarryCarter1998/moba),
+tower AI for a Minecraft MOBA plugin in 2020–21 ([repo](https://github.com/HarryCarter1998/moba),
 [video](https://www.youtube.com/watch?v=b2Kh-83hH3o)).
 
 | Folder | What it is |
