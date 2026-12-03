@@ -5,7 +5,7 @@ that found settlements, raise armies, run caravans and besiege each other's town
 only the NPC side: the raw role files, models and animations, the Java components the roles call,
 and renders of every unit across its upgrade tiers.
 
-> **Showcase video:** _link goes here_ · **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn`
+> **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn`
 
 | Folder | What it is |
 |---|---|
