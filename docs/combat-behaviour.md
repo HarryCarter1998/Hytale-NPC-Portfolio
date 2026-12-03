@@ -1058,8 +1058,9 @@ vanilla health and flight behavior, but have no droplist or memory reward. They
 are temporary wildlife and disappear when players leave; other vanilla NPC
 spawning remains disabled in realm worlds. The menu world never spawns birds.
 
-Realm rivers and the shore inside the land bounds (`RealmTemplate_Inside-Bounds`,
-never `Outside-Bounds`) also spawn capped groups of ambient fish. River fish
+Realm rivers and the shore inside the land bounds and the 160-block ocean shore
+limit (`RealmTemplate_Inside-Bounds`, never `Outside-Bounds` water) also spawn
+capped groups of ambient fish. River fish
 follow the biome's climate (cold rivers favour salmon and frostgill, warm rivers
 piranha), while shore ocean water uses the vanilla reef fish at three times the
 river spawn rate and cap. Fish keep vanilla health and swimming behavior, drop

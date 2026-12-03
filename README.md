@@ -7,6 +7,11 @@ and renders of every unit across its upgrade tiers.
 
 > **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn`
 
+Contested Realms is made by a team of two: I build the NPCs, gameplay systems, AI and tooling, and
+Kye Towerzey leads world design (realm terrain and biomes). Earlier NPC work of mine: lane-creep and
+tower AI for a Minecraft MOBA plugin in 2021 ([repo](https://github.com/HarryCarter1998/moba),
+[video](https://www.youtube.com/watch?v=b2Kh-83hH3o)).
+
 | Folder | What it is |
 |---|---|
 | [`npc-pack/Server/NPC`](npc-pack/Server/NPC) | 122 NPC files: roles, templates, components, attitudes, groups |
@@ -109,11 +114,20 @@ resource, so you can see how full a wagon is. (Wagon and cargo meshes are left o
   breaches, reinforcements, ranged engagement, caravan intercepts and routes through walled towns.
   Each run records telemetry and judges it automatically, for example: how many attackers pile on
   one target, how much units dither, whether ranged units stay behind the melee line, how long a
-  gate holds, and who gets stuck where. The full 28-scenario suite passed on 2026-11-16.
+  gate holds, and who gets stuck where. The lab now has 30 scenarios; the full suite (28 scenarios
+  at the time) passed on 2026-11-16.
+- **Unit tests.** The mod has 2,280+ JUnit 5 tests, run with the asset checks on every push and
+  pull request.
 - **Offline model checks.** Every model and clip here was rendered and checked without the game
   client: floating parts, z-fighting, whole-frame keyframes, feet sliding against ground speed, and
   armour clipping through the body mid-walk. The renders in `media/` come from the same renderer
   ([`tools/render_showcase.py`](tools/render_showcase.py)).
+
+## How it's built
+
+AI coding agents do much of the implementation, under my design and review. The mod carries its own
+agent guidance, a dev-control server and the headless checks above, so every change has to compile,
+pass its tests and run on a live server before I look at it.
 
 ## Notes for reviewers
 
