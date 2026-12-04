@@ -5,7 +5,7 @@ that found settlements, raise armies, run caravans and besiege each other's town
 only the NPC side: the raw role files, models and animations, the Java components the roles call,
 and renders of every unit across its upgrade tiers.
 
-> **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn`
+> **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn` · **Showcase video (1:22):** [Watch on YouTube](https://www.youtube.com/watch?v=zn1bDVyR7kI) (multi-class siege & gate breach, caravans crossing clan-built bridges, RTS build mode, autonomous NPC clans & offline QA tooling)
 
 Contested Realms is made by a team of two: I build the NPCs, gameplay systems, AI and tooling, and
 Kye Towerzey leads world design (realm terrain and biomes). Earlier NPC work of mine: lane-creep and
