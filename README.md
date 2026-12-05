@@ -8,7 +8,7 @@ and renders of every unit across its upgrade tiers.
 > **Contact:** Harry Carter, harrycarteruk@gmail.com · Discord: `toshborn` · **Showcase video (1:22):** [Watch on YouTube](https://www.youtube.com/watch?v=zn1bDVyR7kI) (multi-class siege & gate breach, caravans crossing clan-built bridges, RTS build mode, autonomous NPC clans & offline QA tooling)
 
 Contested Realms is made by a team of two: I build the NPCs, gameplay systems, AI and tooling, and
-Kye Towerzey leads world design (realm terrain and biomes). Earlier NPC work of mine: lane-creep and
+my friend Kye leads world design (realm terrain and biomes). Earlier NPC work of mine: lane-creep and
 tower AI for a Minecraft MOBA plugin in 2020–21 ([repo](https://github.com/HarryCarter1998/moba),
 [video](https://www.youtube.com/watch?v=b2Kh-83hH3o)).
 
